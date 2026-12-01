@@ -1,6 +1,6 @@
 """Serve the report on localhost and allow explicit local update requests."""
 import json, subprocess, sys, threading, webbrowser, secrets
-from datetime import datetime
+from datetime import datetime, date
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -11,9 +11,9 @@ LOCK = threading.Lock()
 TOKEN = secrets.token_urlsafe(32)
 UPDATE_CMD = [sys.executable, str(ROOT/'scripts/update_data.py')]
 
-def collect():
+def collect(args):
     try:
-        p = subprocess.run(UPDATE_CMD, cwd=ROOT, capture_output=True, text=True,
+        p = subprocess.run(UPDATE_CMD + args, cwd=ROOT, capture_output=True, text=True,
                            encoding='utf-8', errors='replace', timeout=480)
         (ROOT/'data/local_update.log').write_text(p.stdout+'\n'+p.stderr, encoding='utf-8')
         code = p.returncode
@@ -52,11 +52,20 @@ class Handler(SimpleHTTPRequestHandler):
             return self.json_response(403, {'error': 'Invalid update token'})
         if self.path != '/api/update':
             return self.json_response(404, {'error': 'Not found'})
+        try:
+            n = int(self.headers.get('Content-Length', '0'))
+            if not 0 <= n <= 4096: raise ValueError('Invalid length')
+            opts = json.loads(self.rfile.read(n)) if n else {}
+            target, source, mode = opts.get('date','auto'), opts.get('source','all'), opts.get('mode','missing')
+            if target not in ('auto','yesterday') and date.fromisoformat(target).isoformat() != target: raise ValueError('Invalid date')
+            if source not in ('all','lme','inventory','smm','fx') or mode not in ('missing','refresh'): raise ValueError('Invalid options')
+        except (ValueError, TypeError, AttributeError):
+            return self.json_response(400, {'error': 'Invalid update options'})
         with LOCK:
             if STATE['running']:
                 return self.json_response(409, {'error': 'Update already running'})
             STATE.update(running=True, exit_code=None, message='正在上網抓取資料')
-        threading.Thread(target=collect, daemon=True).start()
+        threading.Thread(target=collect, args=(['--date',target,'--source',source,'--mode',mode],), daemon=True).start()
         return self.json_response(202, {'running': True})
 
 if __name__ == '__main__':

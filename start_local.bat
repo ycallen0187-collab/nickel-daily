@@ -11,13 +11,13 @@ if not exist ".venv\Scripts\python.exe" (
   py -m venv .venv
   if errorlevel 1 goto failed
 )
-if not exist ".venv\nickel_ready_v2" (
+if not exist ".venv\nickel_ready_v84" (
   echo First run: installing Playwright, timezone data and Chromium...
-  .venv\Scripts\python.exe -m pip install playwright==1.58.0 tzdata
+  .venv\Scripts\python.exe -m pip install playwright==1.58.0 tzdata yfinance
   if errorlevel 1 goto failed
   .venv\Scripts\python.exe -m playwright install chromium
   if errorlevel 1 goto failed
-  echo ready> .venv\nickel_ready_v2
+  echo ready> .venv\nickel_ready_v84
 )
 .venv\Scripts\python.exe scripts\local_server.py
 if errorlevel 1 goto failed

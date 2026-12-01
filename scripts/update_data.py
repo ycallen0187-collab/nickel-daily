@@ -1,11 +1,12 @@
 """Update public nickel data. Includes public Metal.com NPI quote."""
-import asyncio, json, re, sys, calendar
+import asyncio, json, re, sys, calendar, argparse
+from datetime import timedelta
 from datetime import datetime, date
 from pathlib import Path
 from zoneinfo import ZoneInfo
 from playwright.async_api import async_playwright
 from metal_parser import parse_metal, URL
-from fx_parser import parse_rows, URLS
+from fx_parser import collect_fx
 
 ROOT = Path(__file__).resolve().parents[1]
 TZ = ZoneInfo('Asia/Taipei')
@@ -59,11 +60,29 @@ def parse_westmetall(rows):
 async def table_rows(scope):
     return await scope.locator('tr').evaluate_all("rows => rows.map(r => Array.from(r.children).filter(c => c.tagName === 'TD' || c.tagName === 'TH').map(c => c.innerText.trim()))")
 
+def options():
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--date', default='auto')
+    parser.add_argument('--source', choices=['all','lme','inventory','smm','fx'], default='all')
+    parser.add_argument('--mode', choices=['missing','refresh'], default='missing')
+    args = parser.parse_args()
+    today = datetime.now(TZ).date()
+    if args.date == 'yesterday': args.date = (today-timedelta(days=1)).isoformat()
+    if args.date != 'auto':
+        d = date.fromisoformat(args.date)
+        if d.isoformat() != args.date or d > today: parser.error('Invalid target date')
+    return args
+
 async def main():
+    args = options()
     now = datetime.now(TZ)
     path = ROOT/'data/prices.json'
     payload = json.loads(path.read_text(encoding='utf-8'))
-    records = payload['records']
+    original = payload['records']
+    import copy
+    records = copy.deepcopy(original)
+    original_fx = copy.deepcopy(payload.get('fx_history', {}))
+    original_latest = copy.deepcopy(payload.get('latest_fx'))
     status = {}
     async with async_playwright() as p:
         browser = await p.chromium.launch()
@@ -81,7 +100,8 @@ async def main():
                     rec = records.setdefault(key, {})
                     rec.update(values)
                     rec.setdefault('sources', {})['lme'] = 'https://www.tachen.com/nickel/nickelrpt.asp'
-            status['lme'] = {'ok': True, 'latest_date': max(tachen), 'source': 'Ta Chen'}
+            tachen = {k:v for k,v in tachen.items() if k <= now.date().isoformat()}
+            status['lme'] = {'ok': True, 'latest_date': max(tachen), 'source': 'Ta Chen', 'tachen_rows': len(tachen), 'tachen_first': min(tachen), 'tachen_latest': max(tachen)}
         except Exception as e:
             status['lme'] = {'ok': False, 'error': str(e)[:220]}
         # Supplement inventory and provide an explicitly labeled price fallback.
@@ -98,9 +118,14 @@ async def main():
                     rec.update(cash=values['cash'], three=values['three'])
                     rec['sources']['lme'] = rec['sources']['inventory']
             status['inventory'] = {'ok': True, 'latest_date': max(fallback), 'source': 'Westmetall fallback'}
-            if not status['lme']['ok']:
-                status['lme']['fallback_error'] = status['lme'].pop('error')
+            fallback = {k:v for k,v in fallback.items() if k <= now.date().isoformat()}
+            status['lme'].update(westmetall_rows=len(fallback), westmetall_first=min(fallback), westmetall_latest=max(fallback))
+            if not status['lme']['ok'] or max(fallback) > status['lme']['latest_date']:
+                if 'error' in status['lme']: status['lme']['primary_error'] = status['lme'].pop('error')
                 status['lme'].update(ok=True, latest_date=max(fallback), source='Westmetall fallback')
+            if args.date != 'auto':
+                status['lme']['target_fetched'] = args.date in tachen or args.date in fallback
+                status['lme']['target_source'] = 'Ta Chen' if args.date in tachen else ('Westmetall fallback' if args.date in fallback else None)
         except Exception as e:
             status['inventory'] = {'ok': False, 'error': str(e)[:220]}
         try:
@@ -125,39 +150,23 @@ async def main():
             else:
                 status['inventory']['primary_error'] = str(e)[:220]
         try:
-            errors = []
-            for fxurl in URLS:
-                try:
-                    await page.goto(fxurl, wait_until='domcontentloaded', timeout=20000)
-                    for attempt in range(5):
-                        try:
-                            captured = datetime.now(TZ)
-                            rate, clock, key, basis, raw = parse_rows(await table_rows(page), captured)
-                            break
-                        except ValueError:
-                            if attempt == 4: raise
-                            await asyncio.sleep(2)
-                    break
-                except Exception as e:
-                    errors.append(f'{fxurl}: {e}')
-            else:
-                raise ValueError(' | '.join(errors))
-            fx = {'rate': rate, 'date': key, 'source_time': clock,
-                  'captured_at': captured.isoformat(timespec='seconds'),
-                  'source': fxurl, 'date_basis': basis, 'raw_row': raw}
-            payload['latest_fx'] = fx
+            captured = datetime.now(TZ)
+            quotes, errors = await asyncio.to_thread(collect_fx, captured, None if args.date == 'auto' else args.date)
+            if not quotes: raise ValueError(' | '.join(errors))
             observations = payload.setdefault('fx_history', {})
-            first = observations.setdefault(key, fx)
-            rec = records.setdefault(key, {})
-            if rec.get('fx') is None and basis == 'explicit source date':
-                rec['fx'] = first['rate']
-                rec['fxCapturedAt'] = first['captured_at']
-                rec.setdefault('sources', {})['fx'] = first['source']
-            status['fx'] = {'ok': basis == 'explicit source date', 'latest_date': key, 'source': fxurl, 'source_time': clock, 'rate': rate, 'raw_row': raw, 'date_basis': basis, 'attempt_errors': errors}
-            if not status['fx']['ok']:
-                status['fx']['error'] = 'Rate captured but source date unverified; use manual FX for selected date' 
+            for key, (rate, clock, source, basis, raw) in quotes.items():
+                fx = {'rate':rate,'date':key,'source_time':clock,'captured_at':captured.isoformat(timespec='seconds'),'source':source,'date_basis':basis,'raw_row':raw}
+                if key not in observations or args.mode == 'refresh': observations[key]=fx
+                rec=records.setdefault(key,{})
+                if rec.get('fx') is None or args.mode == 'refresh':
+                    rec['fx']=rate
+                    rec['fxCapturedAt']=fx['captured_at']
+                    rec.setdefault('sources',{})['fx']=source
+                if key == max(quotes): payload['latest_fx']=fx
+            key=max(quotes)
+            status['fx']={'ok':True,'latest_date':key,'source':quotes[key][2],'rate':quotes[key][0],'source_time':quotes[key][1],'attempt_errors':errors,'fetched_dates':sorted(quotes)}
         except Exception as e:
-            status['fx'] = {'ok': False, 'error': str(e)[:2000]}
+            status['fx']={'ok':False,'error':str(e)[:2000]}
         try:
             await page.goto(URL, wait_until='domcontentloaded', timeout=30000)
             await page.get_by_text('Original', exact=True).first.wait_for(timeout=20000)
@@ -172,6 +181,49 @@ async def main():
         except Exception as e:
             status['smm'] = {'ok': False, 'error': str(e)[:220]}
         await browser.close()
+    groups = {'lme': ['cash','three'], 'inventory': ['inventory'], 'smm': ['low','high','smmAvg','tax','smmRangeEstimated','smmUsdRange','smmUsdExVat'], 'fx': ['fx','fxCapturedAt']}
+    selected = list(groups) if args.source == 'all' else [args.source]
+    target = None if args.date == 'auto' else args.date
+    written = {group: set() for group in selected}
+    for key, candidate in records.items():
+        for group in selected:
+            # Always retain a newly observed SMM quote on its own business date.
+            cross_smm = group == 'smm' and status[group]['ok'] and key == status[group].get('latest_date')
+            cross_fx = group == 'fx' and status[group]['ok'] and key == status[group].get('latest_date')
+            if target and key != target and not cross_smm and not cross_fx: continue
+            if not status[group]['ok']: continue
+            old = original.get(key, {})
+            changed = False
+            for field in groups[group]:
+                if candidate.get(field) is None: continue
+                if args.mode == 'missing' and old.get(field) is not None: continue
+                if candidate.get(field) == old.get(field): continue
+                # Range metadata must follow the actual range, not a retained range.
+                if group == 'smm' and field in ('smmRangeEstimated','smmUsdRange','smmUsdExVat') and args.mode == 'missing' and old.get('low') is not None and old.get('high') is not None: continue
+                dest = original.setdefault(key, {})
+                dest[field] = candidate[field]
+                changed = True
+                written[group].add(key)
+            if changed and candidate.get('sources', {}).get(group):
+                original[key].setdefault('sources', {})[group] = candidate['sources'][group]
+    if 'fx' not in selected:
+        new_fx = payload.get('fx_history', {})
+        payload['fx_history'] = original_fx
+        if 'fx' in selected and status['fx']['ok']:
+            observed = status['fx'].get('latest_date')
+            if observed in new_fx: payload['fx_history'][observed] = new_fx[observed]
+        if original_latest is None: payload.pop('latest_fx', None)
+        else: payload['latest_fx'] = original_latest
+    if target:
+        required = {'lme':['cash','three'],'inventory':['inventory'],'smm':['low','high','smmAvg'],'fx':['fx']}
+        for group in selected:
+            missing = [f for f in required[group] if original.get(target, {}).get(f) is None]
+            status[group]['target_date'] = target
+            status[group]['missing_fields'] = missing
+            status[group]['target_complete'] = not missing
+    for group in selected:
+        status[group]['written_dates'] = sorted(written[group])
+    status = {k:v for k,v in status.items() if k in selected}
     payload['updated_at'] = now.isoformat(timespec='seconds')
     payload['status'] = status
     temp = path.with_suffix('.tmp')
@@ -179,7 +231,7 @@ async def main():
     temp.replace(path)
     print(json.dumps(status, ensure_ascii=False, indent=2))
     # Partial failures remain visible on site. Workflow persists status before failing.
-    return 0 if all(s['ok'] for s in status.values()) else 1
+    return 0 if all(s['ok'] and s.get('target_complete', True) for s in status.values()) else 1
 
 if __name__ == '__main__':
     sys.exit(asyncio.run(main()))

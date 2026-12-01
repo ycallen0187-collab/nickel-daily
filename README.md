@@ -16,7 +16,6 @@ LME 月均價以所選日期當月截至該日已收錄的交易日計算；漲�
 
 ## 更新與使用限制
 
-GitHub Actions 預定於台灣時間週一至週五 08:17、12:17 更新，實際執行可能延遲；擷取失敗時保留既有資料。報表供行情參考，非正式交易報價。公開可讀不代表可自由轉載，資料擷取及公開發布須符合各來源授權與使用條款。
 
 ## 來源網站
 
@@ -37,6 +36,24 @@ GitHub Actions 預定於台灣時間週一至週五 08:17、12:17 更新，實�
 2. Settings → Pages → Source 選擇 **GitHub Actions**。
 3. Settings → Actions → General → Workflow permissions 允許 **Read and write permissions**。若組織政策或分支保護阻止機器人推送，需依公司政策設定可寫入的資料分支。
 4. Actions → **Update nickel report** → **Run workflow**，先執行一次。
-5. 完成後開啟 Pages 網址。查看頁面上的來源狀態、資料日期與匯率時間。排程預設台灣平日08:17與12:17，GitHub排程可能延遲。
 
 本機測試：Windows 安裝 Python 3.12 後執行 `start_local.bat`，首次需下載 Playwright、tzdata 與 Chromium。升級前備份 `data/prices.json`。目前尚未驗證 GitHub 雲端執行結果。
+
+## V8 排程與補抓
+台灣時間週一至週五 11:17、14:17、17:17、22:17；週一至週六 05:17、06:17。Actions → Update nickel report → Run workflow：target_date 可填 auto、yesterday（曆日昨天）或 YYYY-MM-DD；source 選擇寫回來源；mode 選 missing 或 refresh。來源仍全部查詢，僅選定來源與日期寫回。SMM/匯率歷史查詢受限，不以其他日期補值。HTML 人工補登僅儲存在本機瀏覽器，不同步 GitHub。預設最近完整日期，若無完整日期則顯示最新日期及缺漏。
+
+### 本機指定日期補抓
+使用 start_local.bat 開啟報表，展開進階設定，選擇自動／昨天／所選資料日期、來源及僅補缺漏／重新擷取，再按上網更新資料。歷史行情仍受來源可用性限制。
+
+
+### V8.1
+指定日期補抓時，若選擇 SMM 或全部來源，最新 SMM 報價仍依其實際報價日期保存，不回填目標日期。擷取結果、寫入日期及目標完整性分開顯示。StockQ 解析器未修改。
+
+## V8.2
+LME 增加來源日期範圍與筆數，Westmetall 較新時標示備援；StockQ 增加列辨識及失敗診斷，未確認日期仍不寫入。
+
+### V8.3
+StockQ 專屬頁優先；只接受主報價與來源日期，匯率按實際日期跨日保存。
+
+### V8.4 FX
+StockQ HTTP first, Yahoo CNY=X 5-minute fallback with Taipei timestamp. StockQ clock-only quotes are not automatically assigned a date; Yahoo is used instead. Explicit historical target uses daily data only if missing (refresh can replace), rejecting flat OHLC. No bulk historical backfill. Local and Actions install yfinance. Schedule unchanged.
