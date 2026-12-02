@@ -2195,52 +2195,86 @@
       "smmUsdExVat": 137.32,
       "sources": {
         "smm": "https://www-old.metal.com/Nickel/202412310017",
-        "fx": "Yahoo Finance CNY=X (5m)"
+        "fx": "Yahoo Finance CNY=X (5m)",
+        "lme": "https://www.tachen.com/nickel/nickelrpt.asp",
+        "inventory": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Ni_cash"
       },
       "fx": 6.6517,
-      "fxCapturedAt": "2026-12-01T15:05:53+08:00"
+      "fxCapturedAt": "2026-12-01T15:05:53+08:00",
+      "cash": 16030.0,
+      "three": 16185.0,
+      "inventory": 277134.0
+    },
+    "2026-12-02": {
+      "fx": 6.6528,
+      "fxCapturedAt": "2026-12-02T08:27:22+08:00",
+      "sources": {
+        "fx": "Yahoo Finance CNY=X (5m)"
+      }
     }
   },
-  "updated_at": "2026-12-01T16:13:40+08:00",
+  "updated_at": "2026-12-02T08:27:18+08:00",
   "status": {
     "lme": {
       "ok": true,
-      "latest_date": "2026-11-30",
+      "latest_date": "2026-12-01",
       "source": "Ta Chen",
-      "tachen_rows": 232,
+      "tachen_rows": 233,
       "tachen_first": "2026-01-02",
-      "tachen_latest": "2026-11-30",
-      "westmetall_rows": 232,
+      "tachen_latest": "2026-12-01",
+      "westmetall_rows": 233,
       "westmetall_first": "2026-01-02",
-      "westmetall_latest": "2026-11-30",
-      "written_dates": []
+      "westmetall_latest": "2026-12-01",
+      "target_fetched": true,
+      "target_source": "Ta Chen",
+      "target_date": "2026-12-01",
+      "missing_fields": [],
+      "target_complete": true,
+      "written_dates": [
+        "2026-12-01"
+      ]
     },
     "inventory": {
       "ok": true,
-      "latest_date": "2026-11-30",
-      "source": "Anue",
-      "written_dates": []
+      "latest_date": "2026-12-01",
+      "source": "Westmetall fallback",
+      "primary_error": "Could not identify inventory quote and business date",
+      "target_date": "2026-12-01",
+      "missing_fields": [],
+      "target_complete": true,
+      "written_dates": [
+        "2026-12-01"
+      ]
     },
     "fx": {
       "ok": true,
-      "latest_date": "2026-12-01",
+      "latest_date": "2026-12-02",
       "source": "Yahoo Finance CNY=X (5m)",
-      "rate": 6.6531,
-      "source_time": "16:10",
+      "rate": 6.6528,
+      "source_time": "07:35",
       "attempt_errors": [
-        "https://www.stockq.org/forex/USDCNY.php: Detail page: no unambiguous main quote and date; title area: 美元/人民幣匯率 - StockQ.org \n\n \n \n \n \n \n \n\n \n\n \n\n \n \n\n \n \n \n   \n     \n       \n       \n \n \n \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/1  16:13:48  \n   \n \n\n\n \n \n\n \n﻿ \n \n\n \n\n \n 國際貨幣匯率 \n 歐元/美元 \n 英鎊/美元 \n 美元/日圓 \n 美元/人民幣 \n 美元/台幣 \n 亞洲貨幣匯率 \n 澳幣/美元 \n 紐幣/美元 \n 美元/港幣 \n 美元/泰銖 \n 美元/新元 \n 美元/菲披索 \n 美元/馬來幣 \n 美元/印尼盾 \n 美元/印度盧比 \n 歐洲貨幣匯率 \n 美元/俄盧布 \n 美元/南非幣 \n 英鎊/日圓 \n 歐元/日圓 \n 歐元/英鎊 \n 歐元/加幣 \n 歐元/瑞典克朗 ",
-        "https://www.stockq.org/: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/1  16:13:48  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n \n \n \n \n \n    美國公債指數 \n \n \n 美元指數 \n -0.17 % \n 03:07 \n \n\n \n 日圓指數 \n -0.04 % \n 11/30 \n \n\n \n 30年公債價格指數 \n -0.06 % \n 11/30 \n \n\n \n 30年公債利率指數 \n -0.45 % \n 11/30 \n \n\n \n 10年公債利率指數 \n -0.2",
-        "https://www.stockq.org/?utm_source=chatgpt.com: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/1  16:13:48  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n \n \n \n \n \n    美國公債指數 \n \n \n 美元指數 \n -0.17 % \n 03:07 \n \n\n \n 日圓指數 \n -0.04 % \n 11/30 \n \n\n \n 30年公債價格指數 \n -0.06 % \n 11/30 \n \n\n \n 30年公債利率指數 \n -0.45 % \n 11/30 \n \n\n \n 10年公債利率指數 \n -0.2"
+        "https://www.stockq.org/forex/USDCNY.php: Detail page: no unambiguous main quote and date; title area: 美元/人民幣匯率 - StockQ.org \n\n \n \n \n \n \n \n\n \n\n \n\n \n \n\n \n \n \n   \n     \n       \n       \n \n \n \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/2  08:27:22  \n   \n \n\n\n \n \n\n \n﻿ \n \n\n \n\n \n 國際貨幣匯率 \n 歐元/美元 \n 英鎊/美元 \n 美元/日圓 \n 美元/人民幣 \n 美元/台幣 \n 亞洲貨幣匯率 \n 澳幣/美元 \n 紐幣/美元 \n 美元/港幣 \n 美元/泰銖 \n 美元/新元 \n 美元/菲披索 \n 美元/馬來幣 \n 美元/印尼盾 \n 美元/印度盧比 \n 歐洲貨幣匯率 \n 美元/俄盧布 \n 美元/南非幣 \n 英鎊/日圓 \n 歐元/日圓 \n 歐元/英鎊 \n 歐元/加幣 \n 歐元/瑞典克朗 ",
+        "https://www.stockq.org/: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/2  08:27:22  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n\n \n\n \n \n 美國10年期公債殖利率 & 美國2年期公債殖利率 走勢比較圖 \n \n \n\n \n \n \n \n \n\n\n \n \n\n\n\n\n \n\n\n \n \n 10年期公債殖利率 ： 5.060% \n    \n (美東時間 12/01) \n \n \n\n \n \n 日區間：4.949% ~ 5.063% \n \n \n \n\n \n\n \n\n\n\n\n\n \n \n\n\n \n\n\n",
+        "https://www.stockq.org/?utm_source=chatgpt.com: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/2  08:27:23  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n\n \n\n \n \n 美國10年期公債殖利率 & 美國2年期公債殖利率 走勢比較圖 \n \n \n\n \n \n \n \n \n\n\n \n \n\n\n\n\n \n\n\n \n \n 10年期公債殖利率 ： 5.060% \n    \n (美東時間 12/01) \n \n \n\n \n \n 日區間：4.949% ~ 5.063% \n \n \n \n\n \n\n \n\n\n\n\n\n \n \n\n\n \n\n\n",
+        "Yahoo daily 2026-12-01: flat OHLC; not automatically saved"
       ],
       "fetched_dates": [
-        "2026-12-01"
+        "2026-12-02"
       ],
-      "written_dates": []
+      "target_date": "2026-12-01",
+      "missing_fields": [],
+      "target_complete": true,
+      "written_dates": [
+        "2026-12-02"
+      ]
     },
     "smm": {
       "ok": true,
       "latest_date": "2026-12-01",
       "source": "Metal.com (CNY average; estimated range)",
+      "target_date": "2026-12-01",
+      "missing_fields": [],
+      "target_complete": true,
       "written_dates": []
     }
   },
@@ -2256,6 +2290,18 @@
         "2026-12-01 15:05:00+08:00",
         6.651700019836426
       ]
+    },
+    "2026-12-02": {
+      "rate": 6.6528,
+      "date": "2026-12-02",
+      "source_time": "07:35",
+      "captured_at": "2026-12-02T08:27:22+08:00",
+      "source": "Yahoo Finance CNY=X (5m)",
+      "date_basis": "explicit source date",
+      "raw_row": [
+        "2026-12-02 07:35:00+08:00",
+        6.6528000831604
+      ]
     }
   },
   "historical_import": {
@@ -2265,15 +2311,15 @@
     "note": "Imported historical snapshot; not a scheduled update"
   },
   "latest_fx": {
-    "rate": 6.6531,
-    "date": "2026-12-01",
-    "source_time": "16:10",
-    "captured_at": "2026-12-01T16:13:47+08:00",
+    "rate": 6.6528,
+    "date": "2026-12-02",
+    "source_time": "07:35",
+    "captured_at": "2026-12-02T08:27:22+08:00",
     "source": "Yahoo Finance CNY=X (5m)",
     "date_basis": "explicit source date",
     "raw_row": [
-      "2026-12-01 16:10:00+08:00",
-      6.65310001373291
+      "2026-12-02 07:35:00+08:00",
+      6.6528000831604
     ]
   }
 }
