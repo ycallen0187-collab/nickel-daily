@@ -19,9 +19,8 @@ def apply_report_fx(payload, now, bars):
         candidates=[(datetime.fromisoformat(t),v) for t,v in history.items() if datetime.fromisoformat(t)<=limit and datetime.fromisoformat(t)>=cutoff-timedelta(days=4)]
         if not candidates: continue
         stamp,rate=max(candidates)
-        # Do not freeze an old observation when the feed has not reached cutoff,
-        # except on weekends (market may be closed).
-        locked=now>=cutoff and (cutoff-stamp<=timedelta(minutes=15) or cutoff.weekday()>=5)
+        # Freeze the latest eligible observation at or before the cutoff.
+        locked=now>=cutoff
         old=rec.get('reportFx',{})
         if old.get('quote_at') and datetime.fromisoformat(old['quote_at'])>stamp: continue
         rec['reportFx']={'rate':rate,'quote_at':stamp.isoformat(),'cutoff':cutoff.isoformat(),'locked':locked,'source':'Yahoo Finance CNY=X (5m completed close)'}
