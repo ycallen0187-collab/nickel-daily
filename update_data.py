@@ -232,6 +232,8 @@ async def main():
         except Exception as e:
             status['fx']['report_fx_ok'] = False
             status['fx']['report_fx_error'] = str(e)[:500]
+    from report_price import save_report_prices
+    save_report_prices(payload, datetime.now(TZ))
     payload['updated_at'] = now.isoformat(timespec='seconds')
     payload['status'] = status
     temp = path.with_suffix('.tmp')
