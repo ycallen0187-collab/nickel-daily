@@ -3374,14 +3374,14 @@
       "tax": 0.13,
       "reportPrice": {
         "avg": 1036.0,
-        "rate": 6.66,
+        "rate": 6.6595,
         "tax": 0.13,
-        "usd": 13766,
+        "usd": 13767,
         "locked": false,
         "state": "provisional",
-        "quote_at": "2026-12-04T04:55:00+08:00",
+        "quote_at": "2026-12-04T05:25:00+08:00",
         "source": "Yahoo Finance CNY=X (5m completed close)",
-        "saved_at": "2026-12-04T05:01:04+08:00"
+        "saved_at": "2026-12-04T05:29:22+08:00"
       },
       "reportPriceHistory": [
         {
@@ -3405,13 +3405,24 @@
           "quote_at": "2026-12-04T04:55:00+08:00",
           "source": "Yahoo Finance CNY=X (5m completed close)",
           "saved_at": "2026-12-04T05:01:04+08:00"
+        },
+        {
+          "avg": 1036.0,
+          "rate": 6.6595,
+          "tax": 0.13,
+          "usd": 13767,
+          "locked": false,
+          "state": "provisional",
+          "quote_at": "2026-12-04T05:25:00+08:00",
+          "source": "Yahoo Finance CNY=X (5m completed close)",
+          "saved_at": "2026-12-04T05:29:22+08:00"
         }
       ],
       "cash": 15625.0,
       "three": 15850.0,
       "reportFx": {
-        "rate": 6.66,
-        "quote_at": "2026-12-04T04:55:00+08:00",
+        "rate": 6.6595,
+        "quote_at": "2026-12-04T05:25:00+08:00",
         "cutoff": "2026-12-04T08:00:00+08:00",
         "locked": false,
         "source": "Yahoo Finance CNY=X (5m completed close)"
@@ -3425,7 +3436,7 @@
       }
     }
   },
-  "updated_at": "2026-12-04T05:00:54+08:00",
+  "updated_at": "2026-12-04T05:29:11+08:00",
   "status": {
     "lme": {
       "ok": true,
@@ -3437,9 +3448,7 @@
       "westmetall_rows": 234,
       "westmetall_first": "2026-01-02",
       "westmetall_latest": "2026-12-02",
-      "written_dates": [
-        "2026-12-03"
-      ]
+      "written_dates": []
     },
     "inventory": {
       "ok": true,
@@ -3452,19 +3461,17 @@
       "ok": true,
       "latest_date": "2026-12-04",
       "source": "Yahoo Finance CNY=X (5m)",
-      "rate": 6.66,
-      "source_time": "04:50",
+      "rate": 6.6595,
+      "source_time": "05:20",
       "attempt_errors": [
-        "https://www.stockq.org/forex/USDCNY.php: Detail page: no unambiguous main quote and date; title area: 美元/人民幣匯率 - StockQ.org \n\n \n \n \n \n \n \n\n \n\n \n\n \n \n\n \n \n \n   \n     \n       \n       \n \n \n \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/4  05:00:59  \n   \n \n\n\n \n \n\n \n﻿ \n \n\n \n\n \n 國際貨幣匯率 \n 歐元/美元 \n 英鎊/美元 \n 美元/日圓 \n 美元/人民幣 \n 美元/台幣 \n 亞洲貨幣匯率 \n 澳幣/美元 \n 紐幣/美元 \n 美元/港幣 \n 美元/泰銖 \n 美元/新元 \n 美元/菲披索 \n 美元/馬來幣 \n 美元/印尼盾 \n 美元/印度盧比 \n 歐洲貨幣匯率 \n 美元/俄盧布 \n 美元/南非幣 \n 英鎊/日圓 \n 歐元/日圓 \n 歐元/英鎊 \n 歐元/加幣 \n 歐元/瑞典克朗 ",
-        "https://www.stockq.org/: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/4  05:01:00  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n\n \n \n 10年期公債殖利率 ： 5.070% \n    \n (美東時間 14:34) \n \n \n\n \n \n 日區間：5.01% ~ 5.101% \n \n \n \n\n \n\n \n\n\n \n\n \n \n 聯博固定收益週訊 \n 聯博投信    2026-11-30 \n 美國10月整體PCE年增3.8%，核心PCE年增3.3%，略高於市場預期，通膨仍高於聯準會2%目標...\n \n 閱讀全文  ",
-        "https://www.stockq.org/?utm_source=chatgpt.com: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/4  05:01:00  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n\n \n \n 10年期公債殖利率 ： 5.070% \n    \n (美東時間 14:34) \n \n \n\n \n \n 日區間：5.01% ~ 5.101% \n \n \n \n\n \n\n \n\n\n \n\n \n \n 聯博固定收益週訊 \n 聯博投信    2026-11-30 \n 美國10月整體PCE年增3.8%，核心PCE年增3.3%，略高於市場預期，通膨仍高於聯準會2%目標...\n \n 閱讀全文  "
+        "https://www.stockq.org/forex/USDCNY.php: Detail page: no unambiguous main quote and date; title area: 美元/人民幣匯率 - StockQ.org \n\n \n \n \n \n \n \n\n \n\n \n\n \n \n\n \n \n \n   \n     \n       \n       \n \n \n \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/4  05:29:17  \n   \n \n\n\n \n \n\n \n﻿ \n \n\n \n\n \n 國際貨幣匯率 \n 歐元/美元 \n 英鎊/美元 \n 美元/日圓 \n 美元/人民幣 \n 美元/台幣 \n 亞洲貨幣匯率 \n 澳幣/美元 \n 紐幣/美元 \n 美元/港幣 \n 美元/泰銖 \n 美元/新元 \n 美元/菲披索 \n 美元/馬來幣 \n 美元/印尼盾 \n 美元/印度盧比 \n 歐洲貨幣匯率 \n 美元/俄盧布 \n 美元/南非幣 \n 英鎊/日圓 \n 歐元/日圓 \n 歐元/英鎊 \n 歐元/加幣 \n 歐元/瑞典克朗 ",
+        "https://www.stockq.org/: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/4  05:29:17  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n\n \n\n \n\n \n \n\n \n \n 10年期公債期貨 ： 108.6875 \n    \n (美東時間 00:36) \n \n \n\n \n 未平倉量：819,289  \n (108.6406 ~ 108.7813) \n \n \n \n \n\n \n \n \n \n \n\n\n \n\n \n\n \n\n\n \n\n \n \n 聯博固定收益週訊 \n 聯博投信    2026-11-23 \n 美國首次申領失業救濟人數小幅增加",
+        "https://www.stockq.org/?utm_source=chatgpt.com: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/4  05:29:18  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n\n \n\n \n\n \n \n\n \n \n 10年期公債期貨 ： 108.6875 \n    \n (美東時間 00:36) \n \n \n\n \n 未平倉量：819,289  \n (108.6406 ~ 108.7813) \n \n \n \n \n\n \n \n \n \n \n\n\n \n\n \n\n \n\n\n \n\n \n \n 聯博固定收益週訊 \n 聯博投信    2026-11-23 \n 美國首次申領失業救濟人數小幅增加"
       ],
       "fetched_dates": [
         "2026-12-04"
       ],
-      "written_dates": [
-        "2026-12-04"
-      ],
+      "written_dates": [],
       "report_fx_ok": true
     },
     "smm": {
@@ -3531,15 +3538,15 @@
     "note": "Imported historical snapshot; not a scheduled update"
   },
   "latest_fx": {
-    "rate": 6.66,
+    "rate": 6.6595,
     "date": "2026-12-04",
-    "source_time": "04:50",
-    "captured_at": "2026-12-04T05:00:59+08:00",
+    "source_time": "05:20",
+    "captured_at": "2026-12-04T05:29:17+08:00",
     "source": "Yahoo Finance CNY=X (5m)",
     "date_basis": "explicit source date",
     "raw_row": [
-      "2026-12-04 04:50:00+08:00",
-      6.659999847412109
+      "2026-12-04 05:20:00+08:00",
+      6.6595001220703125
     ]
   },
   "report_fx_observations": {
@@ -4794,6 +4801,7 @@
     "2026-12-04T02:55:00+08:00": 6.6513,
     "2026-12-04T04:10:00+08:00": 6.6595,
     "2026-12-04T04:20:00+08:00": 6.6595,
-    "2026-12-04T04:55:00+08:00": 6.66
+    "2026-12-04T04:55:00+08:00": 6.66,
+    "2026-12-04T05:25:00+08:00": 6.6595
   }
 }
