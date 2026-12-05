@@ -3530,7 +3530,7 @@
       }
     }
   },
-  "updated_at": "2026-12-05T10:02:10+08:00",
+  "updated_at": "2026-12-05T10:54:48+08:00",
   "status": {
     "lme": {
       "ok": true,
@@ -3549,9 +3549,7 @@
       "latest_date": "2026-12-04",
       "source": "Westmetall fallback",
       "primary_error": "Could not identify inventory quote and business date",
-      "written_dates": [
-        "2026-12-04"
-      ]
+      "written_dates": []
     },
     "fx": {
       "ok": true,
@@ -3561,8 +3559,8 @@
       "source_time": "06:25",
       "attempt_errors": [
         "https://www.stockq.org/forex/USDCNY.php: Detail quote out of range",
-        "https://www.stockq.org/: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/5  10:02:15  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n\n \n\n \n \n 美國20年期公債殖利率 & 元大美債20年 走勢比較圖 \n \n \n\n \n \n \n \n \n\n\n \n \n\n\n\n\n \n\n \n \n \n\n \n\n\n\n\n\n \n \n\n\n \n\n\n \n \n\n \n \n \n\n \n股市行事曆：\n 12/09  • 隔日 3:00 美國FED利率決議\n  \n 12/10  • 21:30 美國CPI\n  \n 12/15",
-        "https://www.stockq.org/?utm_source=chatgpt.com: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/5  10:02:16  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n \n 聯博固定收益週訊 \n 聯博投信    2026-11-23 \n 美國首次申領失業救濟人數小幅增加至20.3萬人，但仍處低檔；持續申領人數則升至176.3萬人，顯示企業裁員雖未大幅增加...\n \n 閱讀全文  → \n \n \n\n \n\n\n\n\n \n\n \n \n \n \n \n \n    非投資級公司債指數   12/3 \n \n \n CCC債券指數 \n "
+        "https://www.stockq.org/: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/5  10:54:53  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n \n 聯博固定收益週訊 \n 聯博投信    2026-11-30 \n 美國10月整體PCE年增3.8%，核心PCE年增3.3%，略高於市場預期，通膨仍高於聯準會2%目標...\n \n 閱讀全文  → \n \n \n\n \n\n\n\n\n \n\n \n \n \n \n \n \n    投資級公司債指數   12/3 \n \n \n AA級公司債指數 \n 0.09 % \n \n",
+        "https://www.stockq.org/?utm_source=chatgpt.com: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/5  10:54:54  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n \n 聯博固定收益週訊 \n 聯博投信    2026-11-30 \n 美國10月整體PCE年增3.8%，核心PCE年增3.3%，略高於市場預期，通膨仍高於聯準會2%目標...\n \n 閱讀全文  → \n \n \n\n \n\n\n\n\n \n\n \n \n \n \n \n \n    投資級公司債指數   12/3 \n \n \n AA級公司債指數 \n 0.09 % \n \n"
       ],
       "fetched_dates": [
         "2026-12-05"
@@ -3649,7 +3647,7 @@
     "rate": 6.6696,
     "date": "2026-12-05",
     "source_time": "06:25",
-    "captured_at": "2026-12-05T10:02:14+08:00",
+    "captured_at": "2026-12-05T10:54:53+08:00",
     "source": "Yahoo Finance CNY=X (5m)",
     "date_basis": "explicit source date",
     "raw_row": [
