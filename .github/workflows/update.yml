@@ -21,7 +21,6 @@ on:
   schedule:
     - cron: '17 3,6,9,14 * * 1-5'
     - cron: '17 21,22 * * 0-5'
-    - cron: '7,17,27,37,47,57 * * * *'
 permissions:
   contents: write
   pages: write
