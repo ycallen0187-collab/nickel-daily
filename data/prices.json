@@ -3843,7 +3843,8 @@
       "sources": {
         "fx": "Yahoo Finance CNY=X (5m)",
         "smm": "https://www-old.metal.com/Nickel/202412310017",
-        "lme": "https://www.tachen.com/nickel/nickelrpt.asp"
+        "lme": "https://www.tachen.com/nickel/nickelrpt.asp",
+        "inventory": "https://invest.cnyes.com/EOD/detail/NDWS"
       },
       "low": 1021,
       "high": 1046,
@@ -3936,7 +3937,8 @@
         "cutoff": "2026-12-12T08:00:00+08:00",
         "locked": true,
         "source": "Yahoo Finance CNY=X (5m completed close)"
-      }
+      },
+      "inventory": 281340.0
     },
     "2026-12-12": {
       "fx": 6.6803,
@@ -3946,8 +3948,28 @@
       }
     }
   },
-  "updated_at": "2026-12-12T08:07:49+08:00",
+  "updated_at": "2026-12-12T19:03:03+08:00",
   "status": {
+    "lme": {
+      "ok": true,
+      "latest_date": "2026-12-11",
+      "source": "Ta Chen",
+      "tachen_rows": 241,
+      "tachen_first": "2026-01-02",
+      "tachen_latest": "2026-12-11",
+      "westmetall_rows": 241,
+      "westmetall_first": "2026-01-02",
+      "westmetall_latest": "2026-12-11",
+      "written_dates": []
+    },
+    "inventory": {
+      "ok": true,
+      "latest_date": "2026-12-11",
+      "source": "Anue",
+      "written_dates": [
+        "2026-12-11"
+      ]
+    },
     "fx": {
       "ok": true,
       "latest_date": "2026-12-12",
@@ -3955,15 +3977,21 @@
       "rate": 6.6803,
       "source_time": "06:20",
       "attempt_errors": [
-        "https://www.stockq.org/forex/USDCNY.php: Detail page: no unambiguous main quote and date; title area: 美元/人民幣匯率 - StockQ.org \n\n \n \n \n \n \n \n\n \n\n \n\n \n \n\n \n \n \n   \n     \n       \n       \n \n \n \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/12  08:07:53  \n   \n \n\n\n \n \n\n \n﻿ \n \n\n \n\n \n 國際貨幣匯率 \n 歐元/美元 \n 英鎊/美元 \n 美元/日圓 \n 美元/人民幣 \n 美元/台幣 \n 亞洲貨幣匯率 \n 澳幣/美元 \n 紐幣/美元 \n 美元/港幣 \n 美元/泰銖 \n 美元/新元 \n 美元/菲披索 \n 美元/馬來幣 \n 美元/印尼盾 \n 美元/印度盧比 \n 歐洲貨幣匯率 \n 美元/俄盧布 \n 美元/南非幣 \n 英鎊/日圓 \n 歐元/日圓 \n 歐元/英鎊 \n 歐元/加幣 \n 歐元/瑞典克朗",
-        "https://www.stockq.org/: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/12  08:07:53  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n \n 聯博固定收益週訊 \n 聯博投信    2026-12-07 \n 美國11月非農就業人數減少6000人，遠低於市場預期的增加8.6萬人；失業率降至4.0%，主要反映勞動參與率下降及勞動人口減少...\n \n 閱讀全文  → \n \n \n\n \n\n\n\n\n \n\n \n \n \n \n \n \n    投資級公司債指數   12/11 \n \n \n AA級公司",
-        "https://www.stockq.org/?utm_source=chatgpt.com: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/12  08:07:53  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n \n 聯博固定收益週訊 \n 聯博投信    2026-12-07 \n 美國11月非農就業人數減少6000人，遠低於市場預期的增加8.6萬人；失業率降至4.0%，主要反映勞動參與率下降及勞動人口減少...\n \n 閱讀全文  → \n \n \n\n \n\n\n\n\n \n\n \n \n \n \n \n \n    投資級公司債指數   12/11 \n \n \n AA級公司"
+        "https://www.stockq.org/forex/USDCNY.php: Detail quote out of range",
+        "https://www.stockq.org/: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/12  19:03:10  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n\n \n\n \n \n 台灣加權指數 & 香港恆生指數 走勢比較圖 \n \n \n\n \n \n \n \n \n\n\n \n \n\n\n\n\n \n\n \n \n \n\n \n\n\n\n\n\n \n \n\n\n \n\n\n \n \n\n \n \n \n\n \n股市行事曆：\n 12/15  • 21:30 美國PPI\n  \n 12/16  • 台指期結算\n  \n 12/18  • 美股四巫日\n  \n 12/",
+        "https://www.stockq.org/?utm_source=chatgpt.com: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/12  19:03:10  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n\n \n\n \n \n 台灣加權指數 & 香港恆生指數 走勢比較圖 \n \n \n\n \n \n \n \n \n\n\n \n \n\n\n\n\n \n\n \n \n \n\n \n\n\n\n\n\n \n \n\n\n \n\n\n \n \n\n \n \n \n\n \n股市行事曆：\n 12/15  • 21:30 美國PPI\n  \n 12/16  • 台指期結算\n  \n 12/18  • 美股四巫日\n  \n 12/"
       ],
       "fetched_dates": [
         "2026-12-12"
       ],
       "written_dates": [],
       "report_fx_ok": true
+    },
+    "smm": {
+      "ok": true,
+      "latest_date": "2026-12-11",
+      "source": "Metal.com (CNY average; estimated range)",
+      "written_dates": []
     }
   },
   "fx_history": {
@@ -4110,7 +4138,7 @@
     "rate": 6.6803,
     "date": "2026-12-12",
     "source_time": "06:20",
-    "captured_at": "2026-12-12T08:07:53+08:00",
+    "captured_at": "2026-12-12T19:03:09+08:00",
     "source": "Yahoo Finance CNY=X (5m)",
     "date_basis": "explicit source date",
     "raw_row": [
