@@ -3984,7 +3984,7 @@
       ]
     }
   },
-  "updated_at": "2026-12-14T14:17:43+08:00",
+  "updated_at": "2026-12-14T17:18:07+08:00",
   "status": {
     "lme": {
       "ok": true,
@@ -4008,12 +4008,12 @@
       "ok": true,
       "latest_date": "2026-12-14",
       "source": "Yahoo Finance CNY=X (5m)",
-      "rate": 6.6819,
-      "source_time": "14:15",
+      "rate": 6.6902,
+      "source_time": "17:15",
       "attempt_errors": [
-        "https://www.stockq.org/forex/USDCNY.php: Detail page: no unambiguous main quote and date; title area: 美元/人民幣匯率 - StockQ.org \n\n \n \n \n \n \n \n\n \n\n \n\n \n \n\n \n \n \n   \n     \n       \n       \n \n \n \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/14  14:17:48  \n   \n \n\n\n \n \n\n \n﻿ \n \n\n \n\n \n 國際貨幣匯率 \n 歐元/美元 \n 英鎊/美元 \n 美元/日圓 \n 美元/人民幣 \n 美元/台幣 \n 亞洲貨幣匯率 \n 澳幣/美元 \n 紐幣/美元 \n 美元/港幣 \n 美元/泰銖 \n 美元/新元 \n 美元/菲披索 \n 美元/馬來幣 \n 美元/印尼盾 \n 美元/印度盧比 \n 歐洲貨幣匯率 \n 美元/俄盧布 \n 美元/南非幣 \n 英鎊/日圓 \n 歐元/日圓 \n 歐元/英鎊 \n 歐元/加幣 \n 歐元/瑞典克朗",
-        "https://www.stockq.org/: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/14  14:17:48  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n \n \n \n \n \n    美國公債指數 \n \n \n 美元指數 \n 0.02 % \n 01:07 \n \n\n \n 日圓指數 \n 0.07 % \n 12/11 \n \n\n \n 30年公債價格指數 \n 0.08 % \n 12/11 \n \n\n \n 30年公債利率指數 \n -0.68 % \n 12/11 \n \n\n \n 10年公債利率指數 \n -0.93 ",
-        "https://www.stockq.org/?utm_source=chatgpt.com: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/14  14:17:49  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n \n \n \n \n \n    美國公債指數 \n \n \n 美元指數 \n 0.02 % \n 01:07 \n \n\n \n 日圓指數 \n 0.07 % \n 12/11 \n \n\n \n 30年公債價格指數 \n 0.08 % \n 12/11 \n \n\n \n 30年公債利率指數 \n -0.68 % \n 12/11 \n \n\n \n 10年公債利率指數 \n -0.93 "
+        "https://www.stockq.org/forex/USDCNY.php: Detail page: no unambiguous main quote and date; title area: 美元/人民幣匯率 - StockQ.org \n\n \n \n \n \n \n \n\n \n\n \n\n \n \n\n \n \n \n   \n     \n       \n       \n \n \n \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/14  17:18:12  \n   \n \n\n\n \n \n\n \n﻿ \n \n\n \n\n \n 國際貨幣匯率 \n 歐元/美元 \n 英鎊/美元 \n 美元/日圓 \n 美元/人民幣 \n 美元/台幣 \n 亞洲貨幣匯率 \n 澳幣/美元 \n 紐幣/美元 \n 美元/港幣 \n 美元/泰銖 \n 美元/新元 \n 美元/菲披索 \n 美元/馬來幣 \n 美元/印尼盾 \n 美元/印度盧比 \n 歐洲貨幣匯率 \n 美元/俄盧布 \n 美元/南非幣 \n 英鎊/日圓 \n 歐元/日圓 \n 歐元/英鎊 \n 歐元/加幣 \n 歐元/瑞典克朗",
+        "https://www.stockq.org/: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/14  17:18:13  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n\n \n\n \n \n 美國20年期公債殖利率 & 元大美債20年 走勢比較圖 \n \n \n\n \n \n \n \n \n\n\n \n \n\n\n\n\n \n\n \n \n \n\n \n\n\n\n\n\n \n \n\n\n \n\n\n \n \n\n \n \n \n\n \n股市行事曆：\n 12/15  • 21:30 美國PPI\n  \n 12/16  • 台指期結算\n  \n 12/18  • 美股四巫日\n ",
+        "https://www.stockq.org/?utm_source=chatgpt.com: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/14  17:18:13  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n\n \n\n \n \n 美國20年期公債殖利率 & 元大美債20年 走勢比較圖 \n \n \n\n \n \n \n \n \n\n\n \n \n\n\n\n\n \n\n \n \n \n\n \n\n\n\n\n\n \n \n\n\n \n\n\n \n \n\n \n \n \n\n \n股市行事曆：\n 12/15  • 21:30 美國PPI\n  \n 12/16  • 台指期結算\n  \n 12/18  • 美股四巫日\n "
       ],
       "fetched_dates": [
         "2026-12-14"
@@ -4181,15 +4181,15 @@
     "note": "Imported historical snapshot; not a scheduled update"
   },
   "latest_fx": {
-    "rate": 6.6819,
+    "rate": 6.6902,
     "date": "2026-12-14",
-    "source_time": "14:15",
-    "captured_at": "2026-12-14T14:17:47+08:00",
+    "source_time": "17:15",
+    "captured_at": "2026-12-14T17:18:12+08:00",
     "source": "Yahoo Finance CNY=X (5m)",
     "date_basis": "explicit source date",
     "raw_row": [
-      "2026-12-14 14:15:00+08:00",
-      6.6819000244140625
+      "2026-12-14 17:15:00+08:00",
+      6.690199851989746
     ]
   },
   "report_fx_observations": {
@@ -6814,6 +6814,42 @@
     "2026-12-14T14:00:00+08:00": 6.6818,
     "2026-12-14T14:05:00+08:00": 6.671,
     "2026-12-14T14:10:00+08:00": 6.6818,
-    "2026-12-14T14:15:00+08:00": 6.682
+    "2026-12-14T14:15:00+08:00": 6.682,
+    "2026-12-14T14:20:00+08:00": 6.6819,
+    "2026-12-14T14:25:00+08:00": 6.6821,
+    "2026-12-14T14:30:00+08:00": 6.6815,
+    "2026-12-14T14:35:00+08:00": 6.6815,
+    "2026-12-14T14:40:00+08:00": 6.6815,
+    "2026-12-14T14:45:00+08:00": 6.6815,
+    "2026-12-14T14:50:00+08:00": 6.6815,
+    "2026-12-14T14:55:00+08:00": 6.6816,
+    "2026-12-14T15:00:00+08:00": 6.6817,
+    "2026-12-14T15:05:00+08:00": 6.6818,
+    "2026-12-14T15:10:00+08:00": 6.6827,
+    "2026-12-14T15:15:00+08:00": 6.6834,
+    "2026-12-14T15:20:00+08:00": 6.6836,
+    "2026-12-14T15:25:00+08:00": 6.6841,
+    "2026-12-14T15:30:00+08:00": 6.6846,
+    "2026-12-14T15:35:00+08:00": 6.6849,
+    "2026-12-14T15:40:00+08:00": 6.6852,
+    "2026-12-14T15:45:00+08:00": 6.6745,
+    "2026-12-14T15:50:00+08:00": 6.6859,
+    "2026-12-14T15:55:00+08:00": 6.686,
+    "2026-12-14T16:00:00+08:00": 6.6858,
+    "2026-12-14T16:05:00+08:00": 6.6851,
+    "2026-12-14T16:10:00+08:00": 6.6852,
+    "2026-12-14T16:15:00+08:00": 6.6856,
+    "2026-12-14T16:20:00+08:00": 6.6867,
+    "2026-12-14T16:25:00+08:00": 6.6869,
+    "2026-12-14T16:30:00+08:00": 6.6875,
+    "2026-12-14T16:35:00+08:00": 6.687,
+    "2026-12-14T16:40:00+08:00": 6.6889,
+    "2026-12-14T16:45:00+08:00": 6.6887,
+    "2026-12-14T16:50:00+08:00": 6.6891,
+    "2026-12-14T16:55:00+08:00": 6.6886,
+    "2026-12-14T17:00:00+08:00": 6.6895,
+    "2026-12-14T17:05:00+08:00": 6.6893,
+    "2026-12-14T17:10:00+08:00": 6.6899,
+    "2026-12-14T17:15:00+08:00": 6.69
   }
 }
