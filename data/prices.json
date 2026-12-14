@@ -3946,14 +3946,34 @@
       "sources": {
         "fx": "Yahoo Finance CNY=X (5m)"
       }
+    },
+    "2026-12-14": {
+      "fx": 6.6803,
+      "fxCapturedAt": "2026-12-14T08:07:55+08:00",
+      "sources": {
+        "fx": "Yahoo Finance CNY=X (5m)"
+      }
     }
   },
-  "updated_at": "2026-12-14T07:17:52+08:00",
+  "updated_at": "2026-12-14T08:07:51+08:00",
   "status": {
     "fx": {
-      "ok": false,
-      "error": "https://www.stockq.org/forex/USDCNY.php: Detail quote out of range | https://www.stockq.org/: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/14  07:17:58  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n \n \n\n \n\n\n \n\n \n \n \n \n \n \n    投資級公司債指數   12/11 \n \n \n AA級公司債指數 \n -0.02 % \n \n\n \n BBB級公司債指數 \n 0.00% \n \n\n \n BC綜合公債券指數 \n 0.12 % \n \n\n \n 美國房貸擔保債券 \n 0.23 % \n \n\n \n 吉利美GNMA債券 \n 0.22 % \n \n\n \n 房利美FNMA債券  | https://www.stockq.org/?utm_source=chatgpt.com: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/14  07:17:59  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n \n \n\n \n\n\n \n\n \n \n \n \n \n \n    投資級公司債指數   12/11 \n \n \n AA級公司債指數 \n -0.02 % \n \n\n \n BBB級公司債指數 \n 0.00% \n \n\n \n BC綜合公債券指數 \n 0.12 % \n \n\n \n 美國房貸擔保債券 \n 0.23 % \n \n\n \n 吉利美GNMA債券 \n 0.22 % \n \n\n \n 房利美FNMA債券 ",
-      "written_dates": [],
+      "ok": true,
+      "latest_date": "2026-12-14",
+      "source": "Yahoo Finance CNY=X (5m)",
+      "rate": 6.6803,
+      "source_time": "08:00",
+      "attempt_errors": [
+        "https://www.stockq.org/forex/USDCNY.php: Detail quote out of range",
+        "https://www.stockq.org/: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/14  08:07:56  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n \n \n \n \n \n    投資級公司債指數   12/11 \n \n \n AA級公司債指數 \n -0.02 % \n \n\n \n BBB級公司債指數 \n 0.00% \n \n\n \n BC綜合公債券指數 \n 0.12 % \n \n\n \n 美國房貸擔保債券 \n 0.23 % \n \n\n \n 吉利美GNMA債券 \n 0.22 % \n \n\n \n 房利美FNMA",
+        "https://www.stockq.org/?utm_source=chatgpt.com: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/14  08:07:57  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n \n \n \n \n \n    投資級公司債指數   12/11 \n \n \n AA級公司債指數 \n -0.02 % \n \n\n \n BBB級公司債指數 \n 0.00% \n \n\n \n BC綜合公債券指數 \n 0.12 % \n \n\n \n 美國房貸擔保債券 \n 0.23 % \n \n\n \n 吉利美GNMA債券 \n 0.22 % \n \n\n \n 房利美FNMA"
+      ],
+      "fetched_dates": [
+        "2026-12-14"
+      ],
+      "written_dates": [
+        "2026-12-14"
+      ],
       "report_fx_ok": true
     }
   },
@@ -4089,6 +4109,18 @@
         "2026-12-12 02:55:00+08:00",
         6.680300235748291
       ]
+    },
+    "2026-12-14": {
+      "rate": 6.6803,
+      "date": "2026-12-14",
+      "source_time": "08:00",
+      "captured_at": "2026-12-14T08:07:55+08:00",
+      "source": "Yahoo Finance CNY=X (5m)",
+      "date_basis": "explicit source date",
+      "raw_row": [
+        "2026-12-14 08:00:00+08:00",
+        6.680300235748291
+      ]
     }
   },
   "historical_import": {
@@ -4099,13 +4131,13 @@
   },
   "latest_fx": {
     "rate": 6.6803,
-    "date": "2026-12-12",
-    "source_time": "06:20",
-    "captured_at": "2026-12-12T19:03:09+08:00",
+    "date": "2026-12-14",
+    "source_time": "08:00",
+    "captured_at": "2026-12-14T08:07:55+08:00",
     "source": "Yahoo Finance CNY=X (5m)",
     "date_basis": "explicit source date",
     "raw_row": [
-      "2026-12-12 06:20:00+08:00",
+      "2026-12-14 08:00:00+08:00",
       6.680300235748291
     ]
   },
@@ -6669,6 +6701,7 @@
     "2026-12-12T05:55:00+08:00": 6.6803,
     "2026-12-12T06:00:00+08:00": 6.6723,
     "2026-12-12T06:05:00+08:00": 6.6803,
-    "2026-12-12T06:25:00+08:00": 6.6803
+    "2026-12-12T06:25:00+08:00": 6.6803,
+    "2026-12-14T08:05:00+08:00": 6.6803
   }
 }
