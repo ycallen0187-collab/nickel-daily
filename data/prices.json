@@ -4087,7 +4087,7 @@
       ]
     }
   },
-  "updated_at": "2026-12-15T14:18:01+08:00",
+  "updated_at": "2026-12-15T17:18:22+08:00",
   "status": {
     "lme": {
       "ok": true,
@@ -4096,9 +4096,9 @@
       "tachen_rows": 242,
       "tachen_first": "2026-01-02",
       "tachen_latest": "2026-12-14",
-      "westmetall_rows": 241,
+      "westmetall_rows": 242,
       "westmetall_first": "2026-01-02",
-      "westmetall_latest": "2026-12-11",
+      "westmetall_latest": "2026-12-14",
       "written_dates": []
     },
     "inventory": {
@@ -4111,12 +4111,12 @@
       "ok": true,
       "latest_date": "2026-12-15",
       "source": "Yahoo Finance CNY=X (5m)",
-      "rate": 6.698,
-      "source_time": "14:15",
+      "rate": 6.6963,
+      "source_time": "17:15",
       "attempt_errors": [
-        "https://www.stockq.org/forex/USDCNY.php: Detail page: no unambiguous main quote and date; title area: 美元/人民幣匯率 - StockQ.org \n\n \n \n \n \n \n \n\n \n\n \n\n \n \n\n \n \n \n   \n     \n       \n       \n \n \n \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/15  14:18:07  \n   \n \n\n\n \n \n\n \n﻿ \n \n\n \n\n \n 國際貨幣匯率 \n 歐元/美元 \n 英鎊/美元 \n 美元/日圓 \n 美元/人民幣 \n 美元/台幣 \n 亞洲貨幣匯率 \n 澳幣/美元 \n 紐幣/美元 \n 美元/港幣 \n 美元/泰銖 \n 美元/新元 \n 美元/菲披索 \n 美元/馬來幣 \n 美元/印尼盾 \n 美元/印度盧比 \n 歐洲貨幣匯率 \n 美元/俄盧布 \n 美元/南非幣 \n 英鎊/日圓 \n 歐元/日圓 \n 歐元/英鎊 \n 歐元/加幣 \n 歐元/瑞典克朗",
-        "https://www.stockq.org/: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/15  14:18:07  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n\n \n\n \n \n 台灣加權指數 & 香港恆生指數 走勢比較圖 \n \n \n\n \n \n \n \n \n\n\n \n \n\n\n\n\n \n\n \n \n \n\n \n\n\n\n\n\n \n \n\n\n \n\n\n \n \n\n \n \n \n\n \n股市行事曆：\n 12/15  • 21:30 美國PPI\n  \n 12/16  • 台指期結算\n  \n 12/18  • 美股四巫日\n  \n 12/",
-        "https://www.stockq.org/?utm_source=chatgpt.com: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/15  14:18:07  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n\n \n\n \n \n 台灣加權指數 & 香港恆生指數 走勢比較圖 \n \n \n\n \n \n \n \n \n\n\n \n \n\n\n\n\n \n\n \n \n \n\n \n\n\n\n\n\n \n \n\n\n \n\n\n \n \n\n \n \n \n\n \n股市行事曆：\n 12/15  • 21:30 美國PPI\n  \n 12/16  • 台指期結算\n  \n 12/18  • 美股四巫日\n  \n 12/"
+        "https://www.stockq.org/forex/USDCNY.php: Detail page: no unambiguous main quote and date; title area: 美元/人民幣匯率 - StockQ.org \n\n \n \n \n \n \n \n\n \n\n \n\n \n \n\n \n \n \n   \n     \n       \n       \n \n \n \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/15  17:18:29  \n   \n \n\n\n \n \n\n \n﻿ \n \n\n \n\n \n 國際貨幣匯率 \n 歐元/美元 \n 英鎊/美元 \n 美元/日圓 \n 美元/人民幣 \n 美元/台幣 \n 亞洲貨幣匯率 \n 澳幣/美元 \n 紐幣/美元 \n 美元/港幣 \n 美元/泰銖 \n 美元/新元 \n 美元/菲披索 \n 美元/馬來幣 \n 美元/印尼盾 \n 美元/印度盧比 \n 歐洲貨幣匯率 \n 美元/俄盧布 \n 美元/南非幣 \n 英鎊/日圓 \n 歐元/日圓 \n 歐元/英鎊 \n 歐元/加幣 \n 歐元/瑞典克朗",
+        "https://www.stockq.org/: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/15  17:18:29  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n \n 聯博固定收益週訊 \n 聯博投信    2026-12-07 \n 美國11月非農就業人數減少6000人，遠低於市場預期的增加8.6萬人；失業率降至4.0%，主要反映勞動參與率下降及勞動人口減少...\n \n 閱讀全文  → \n \n \n\n \n\n\n\n\n \n\n \n \n \n \n \n \n    投資級公司債指數   12/14 \n \n \n AA級公司",
+        "https://www.stockq.org/?utm_source=chatgpt.com: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/15  17:18:30  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n \n 聯博固定收益週訊 \n 聯博投信    2026-12-07 \n 美國11月非農就業人數減少6000人，遠低於市場預期的增加8.6萬人；失業率降至4.0%，主要反映勞動參與率下降及勞動人口減少...\n \n 閱讀全文  → \n \n \n\n \n\n\n\n\n \n\n \n \n \n \n \n \n    投資級公司債指數   12/14 \n \n \n AA級公司"
       ],
       "fetched_dates": [
         "2026-12-15"
@@ -4296,15 +4296,15 @@
     "note": "Imported historical snapshot; not a scheduled update"
   },
   "latest_fx": {
-    "rate": 6.698,
+    "rate": 6.6963,
     "date": "2026-12-15",
-    "source_time": "14:15",
-    "captured_at": "2026-12-15T14:18:07+08:00",
+    "source_time": "17:15",
+    "captured_at": "2026-12-15T17:18:29+08:00",
     "source": "Yahoo Finance CNY=X (5m)",
     "date_basis": "explicit source date",
     "raw_row": [
-      "2026-12-15 14:15:00+08:00",
-      6.697999954223633
+      "2026-12-15 17:15:00+08:00",
+      6.696300029754639
     ]
   },
   "report_fx_observations": {
@@ -7130,6 +7130,42 @@
     "2026-12-15T14:00:00+08:00": 6.6964,
     "2026-12-15T14:05:00+08:00": 6.6979,
     "2026-12-15T14:10:00+08:00": 6.6977,
-    "2026-12-15T14:15:00+08:00": 6.6975
+    "2026-12-15T14:15:00+08:00": 6.6975,
+    "2026-12-15T14:20:00+08:00": 6.6979,
+    "2026-12-15T14:25:00+08:00": 6.6984,
+    "2026-12-15T14:30:00+08:00": 6.6996,
+    "2026-12-15T14:35:00+08:00": 6.6987,
+    "2026-12-15T14:40:00+08:00": 6.6989,
+    "2026-12-15T14:45:00+08:00": 6.6887,
+    "2026-12-15T14:50:00+08:00": 6.7002,
+    "2026-12-15T14:55:00+08:00": 6.7003,
+    "2026-12-15T15:00:00+08:00": 6.6988,
+    "2026-12-15T15:05:00+08:00": 6.6997,
+    "2026-12-15T15:10:00+08:00": 6.6991,
+    "2026-12-15T15:15:00+08:00": 6.6985,
+    "2026-12-15T15:20:00+08:00": 6.697,
+    "2026-12-15T15:25:00+08:00": 6.6973,
+    "2026-12-15T15:30:00+08:00": 6.6973,
+    "2026-12-15T15:35:00+08:00": 6.6979,
+    "2026-12-15T15:40:00+08:00": 6.6982,
+    "2026-12-15T15:45:00+08:00": 6.698,
+    "2026-12-15T15:50:00+08:00": 6.6982,
+    "2026-12-15T15:55:00+08:00": 6.6987,
+    "2026-12-15T16:00:00+08:00": 6.6986,
+    "2026-12-15T16:05:00+08:00": 6.6992,
+    "2026-12-15T16:10:00+08:00": 6.6981,
+    "2026-12-15T16:15:00+08:00": 6.6977,
+    "2026-12-15T16:20:00+08:00": 6.6976,
+    "2026-12-15T16:25:00+08:00": 6.6863,
+    "2026-12-15T16:30:00+08:00": 6.6968,
+    "2026-12-15T16:35:00+08:00": 6.6967,
+    "2026-12-15T16:40:00+08:00": 6.6967,
+    "2026-12-15T16:45:00+08:00": 6.6964,
+    "2026-12-15T16:50:00+08:00": 6.6972,
+    "2026-12-15T16:55:00+08:00": 6.6976,
+    "2026-12-15T17:00:00+08:00": 6.6979,
+    "2026-12-15T17:05:00+08:00": 6.6866,
+    "2026-12-15T17:10:00+08:00": 6.6964,
+    "2026-12-15T17:15:00+08:00": 6.6962
   }
 }
