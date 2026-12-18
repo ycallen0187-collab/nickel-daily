@@ -89,6 +89,8 @@ async def main():
         context = await browser.new_context(locale='zh-TW', timezone_id='Asia/Taipei')
         page = await context.new_page()
         tachen = {}
+        fallback = {}
+        anue_date = None
         try:
             await page.goto('https://www.tachen.com/nickel/nickelrpt.asp', wait_until='domcontentloaded', timeout=60000)
             frame = page.frame_locator('frame[name="bottomFrame"]')
@@ -143,6 +145,7 @@ async def main():
             rec = records.setdefault(key, {})
             rec['inventory'] = stock
             rec.setdefault('sources', {})['inventory'] = 'https://invest.cnyes.com/EOD/detail/NDWS'
+            anue_date = key
             status['inventory'] = {'ok': True, 'latest_date': key, 'source': 'Anue'}
         except Exception as e:
             if status['inventory']['ok']:
@@ -185,6 +188,11 @@ async def main():
     selected = list(groups) if args.source == 'all' else [args.source]
     target = None if args.date == 'auto' else args.date
     written = {group: set() for group in selected}
+    # Count actual dated LME observations, not calendar days or FX-only rows.
+    recent = set(sorted({k for k, v in original.items() if v.get('cash') is not None or v.get('three') is not None} | set(tachen) | set(fallback))[-3:])
+    primary_dates = {'lme': set(tachen), 'inventory': {anue_date} if anue_date else set()}
+    observed_dates = {'lme': set(tachen) | set(fallback), 'inventory': set(fallback) | primary_dates['inventory']}
+    corrections = {g: [] for g in ('lme', 'inventory')}
     for key, candidate in records.items():
         for group in selected:
             # Always retain a newly observed SMM quote on its own business date.
@@ -194,6 +202,29 @@ async def main():
             if not status[group]['ok']: continue
             old = original.get(key, {})
             changed = False
+            if group in primary_dates:
+                if key not in observed_dates[group]: continue
+                primary = key in primary_dates[group]
+                source = candidate.get('sources', {}).get(group)
+                previous_source = old.get('sources', {}).get(group)
+                fields = groups[group]
+                # Never mix the two LME prices from different sources.
+                if not all(candidate.get(f) is not None for f in fields): continue
+                complete = all(old.get(f) is not None for f in fields)
+                allow = not complete or (primary and (key in recent or args.mode == 'refresh')) or (args.mode == 'refresh' and not primary and previous_source and 'westmetall.com' in previous_source)
+                if not primary and previous_source and 'westmetall.com' not in previous_source: continue
+                if not allow: continue
+                values_changed = any(old.get(f) != candidate[f] for f in fields)
+                if not values_changed and previous_source == source: continue
+                if complete and values_changed:
+                    event = {'date': key, 'group': group, 'before': {f: old.get(f) for f in fields}, 'after': {f: candidate[f] for f in fields}, 'previous_source': previous_source, 'source': source, 'at': now.isoformat(timespec='seconds')}
+                    payload.setdefault('price_corrections', []).append(event)
+                    corrections[group].append(event)
+                dest = original.setdefault(key, {})
+                dest.update({f: candidate[f] for f in fields})
+                dest.setdefault('sources', {})[group] = source
+                written[group].add(key)
+                continue
             for field in groups[group]:
                 if candidate.get(field) is None: continue
                 if args.mode == 'missing' and old.get(field) is not None: continue
@@ -223,6 +254,9 @@ async def main():
             status[group]['target_complete'] = not missing
     for group in selected:
         status[group]['written_dates'] = sorted(written[group])
+        if group in corrections:
+            status[group]['recheck_dates'] = sorted(recent)
+            status[group]['corrections'] = corrections[group]
     status = {k:v for k,v in status.items() if k in selected}
     if 'fx' in selected:
         try:
