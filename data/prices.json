@@ -4341,11 +4341,40 @@
       "fx": 6.6975,
       "fxCapturedAt": "2026-12-18T03:01:07+08:00",
       "sources": {
-        "fx": "Yahoo Finance CNY=X (5m)"
-      }
+        "fx": "Yahoo Finance CNY=X (5m)",
+        "smm": "https://www-old.metal.com/Nickel/202412310017"
+      },
+      "low": 1022,
+      "high": 1047,
+      "smmAvg": 1034.5,
+      "tax": 0.13,
+      "reportPrice": {
+        "avg": 1034.5,
+        "rate": 6.6975,
+        "tax": 0.13,
+        "usd": 13669,
+        "locked": false,
+        "state": "fallback",
+        "quote_at": null,
+        "source": "Yahoo Finance CNY=X (5m)",
+        "saved_at": "2026-12-18T11:18:02+08:00"
+      },
+      "reportPriceHistory": [
+        {
+          "avg": 1034.5,
+          "rate": 6.6975,
+          "tax": 0.13,
+          "usd": 13669,
+          "locked": false,
+          "state": "fallback",
+          "quote_at": null,
+          "source": "Yahoo Finance CNY=X (5m)",
+          "saved_at": "2026-12-18T11:18:02+08:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-18T09:17:39+08:00",
+  "updated_at": "2026-12-18T11:17:52+08:00",
   "status": {
     "lme": {
       "ok": true,
@@ -4357,11 +4386,6 @@
       "westmetall_rows": 245,
       "westmetall_first": "2026-01-02",
       "westmetall_latest": "2026-12-17",
-      "target_fetched": true,
-      "target_source": "Westmetall fallback",
-      "target_date": "2026-12-17",
-      "missing_fields": [],
-      "target_complete": true,
       "written_dates": [],
       "recheck_dates": [
         "2026-12-15",
@@ -4374,9 +4398,6 @@
       "ok": true,
       "latest_date": "2026-12-17",
       "source": "Anue",
-      "target_date": "2026-12-17",
-      "missing_fields": [],
-      "target_complete": true,
       "written_dates": [],
       "recheck_dates": [
         "2026-12-15",
@@ -4389,31 +4410,26 @@
       "ok": true,
       "latest_date": "2026-12-18",
       "source": "Yahoo Finance CNY=X (5m)",
-      "rate": 6.6975,
-      "source_time": "09:05",
+      "rate": 6.7052,
+      "source_time": "11:15",
       "attempt_errors": [
-        "https://www.stockq.org/forex/USDCNY.php: Detail page: no unambiguous main quote and date; title area: 美元/人民幣匯率 - StockQ.org \n\n \n \n \n \n \n \n\n \n\n \n\n \n \n\n \n \n \n   \n     \n       \n       \n \n \n \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/18  09:17:44  \n   \n \n\n\n \n \n\n \n﻿ \n \n\n \n\n \n 國際貨幣匯率 \n 歐元/美元 \n 英鎊/美元 \n 美元/日圓 \n 美元/人民幣 \n 美元/台幣 \n 亞洲貨幣匯率 \n 澳幣/美元 \n 紐幣/美元 \n 美元/港幣 \n 美元/泰銖 \n 美元/新元 \n 美元/菲披索 \n 美元/馬來幣 \n 美元/印尼盾 \n 美元/印度盧比 \n 歐洲貨幣匯率 \n 美元/俄盧布 \n 美元/南非幣 \n 英鎊/日圓 \n 歐元/日圓 \n 歐元/英鎊 \n 歐元/加幣 \n 歐元/瑞典克朗",
-        "https://www.stockq.org/: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/18  09:17:44  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n \n 聯博固定收益週訊 \n 聯博投信    2026-12-07 \n 美國11月非農就業人數減少6000人，遠低於市場預期的增加8.6萬人；失業率降至4.0%，主要反映勞動參與率下降及勞動人口減少...\n \n 閱讀全文  → \n \n \n\n \n\n\n\n\n \n\n \n \n \n \n \n \n    非投資級公司債指數   12/17 \n \n \n CCC債",
-        "https://www.stockq.org/?utm_source=chatgpt.com: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/18  09:17:45  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n \n 聯博固定收益週訊 \n 聯博投信    2026-12-07 \n 美國11月非農就業人數減少6000人，遠低於市場預期的增加8.6萬人；失業率降至4.0%，主要反映勞動參與率下降及勞動人口減少...\n \n 閱讀全文  → \n \n \n\n \n\n\n\n\n \n\n \n \n \n \n \n \n    非投資級公司債指數   12/17 \n \n \n CCC債",
-        "Yahoo daily 2026-12-17: flat OHLC; not automatically saved"
+        "https://www.stockq.org/forex/USDCNY.php: Detail page: no unambiguous main quote and date; title area: 美元/人民幣匯率 - StockQ.org \n\n \n \n \n \n \n \n\n \n\n \n\n \n \n\n \n \n \n   \n     \n       \n       \n \n \n \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/18  11:17:56  \n   \n \n\n\n \n \n\n \n﻿ \n \n\n \n\n \n 國際貨幣匯率 \n 歐元/美元 \n 英鎊/美元 \n 美元/日圓 \n 美元/人民幣 \n 美元/台幣 \n 亞洲貨幣匯率 \n 澳幣/美元 \n 紐幣/美元 \n 美元/港幣 \n 美元/泰銖 \n 美元/新元 \n 美元/菲披索 \n 美元/馬來幣 \n 美元/印尼盾 \n 美元/印度盧比 \n 歐洲貨幣匯率 \n 美元/俄盧布 \n 美元/南非幣 \n 英鎊/日圓 \n 歐元/日圓 \n 歐元/英鎊 \n 歐元/加幣 \n 歐元/瑞典克朗",
+        "https://www.stockq.org/: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/18  11:17:56  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n \n \n \n \n \n    投資級公司債指數   12/17 \n \n \n AA級公司債指數 \n -0.36 % \n \n\n \n BBB級公司債指數 \n -0.26 % \n \n\n \n BC綜合公債券指數 \n -0.46 % \n \n\n \n 美國房貸擔保債券 \n -0.50 % \n \n\n \n 吉利美GNMA債券 \n -0.48 % \n \n\n \n 房利",
+        "https://www.stockq.org/?utm_source=chatgpt.com: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/18  11:17:57  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n \n \n \n \n \n    投資級公司債指數   12/17 \n \n \n AA級公司債指數 \n -0.36 % \n \n\n \n BBB級公司債指數 \n -0.26 % \n \n\n \n BC綜合公債券指數 \n -0.46 % \n \n\n \n 美國房貸擔保債券 \n -0.50 % \n \n\n \n 吉利美GNMA債券 \n -0.48 % \n \n\n \n 房利"
       ],
       "fetched_dates": [
         "2026-12-18"
       ],
-      "target_date": "2026-12-17",
-      "missing_fields": [],
-      "target_complete": true,
       "written_dates": [],
       "report_fx_ok": true
     },
     "smm": {
       "ok": true,
-      "latest_date": "2026-12-17",
+      "latest_date": "2026-12-18",
       "source": "Metal.com (CNY average; estimated range)",
-      "target_date": "2026-12-17",
-      "missing_fields": [],
-      "target_complete": true,
-      "written_dates": []
+      "written_dates": [
+        "2026-12-18"
+      ]
     }
   },
   "fx_history": {
@@ -4617,15 +4633,15 @@
     "note": "Imported historical snapshot; not a scheduled update"
   },
   "latest_fx": {
-    "rate": 6.6975,
+    "rate": 6.7052,
     "date": "2026-12-18",
-    "source_time": "09:05",
-    "captured_at": "2026-12-18T09:17:44+08:00",
+    "source_time": "11:15",
+    "captured_at": "2026-12-18T11:17:55+08:00",
     "source": "Yahoo Finance CNY=X (5m)",
     "date_basis": "explicit source date",
     "raw_row": [
-      "2026-12-18 09:05:00+08:00",
-      6.697500228881836
+      "2026-12-18 11:15:00+08:00",
+      6.7052001953125
     ]
   },
   "report_fx_observations": {
@@ -8049,6 +8065,28 @@
     "2026-12-18T06:55:00+08:00": 6.6975,
     "2026-12-18T08:05:00+08:00": 6.6975,
     "2026-12-18T08:45:00+08:00": 6.7047,
-    "2026-12-18T09:10:00+08:00": 6.6975
+    "2026-12-18T09:10:00+08:00": 6.6975,
+    "2026-12-18T09:25:00+08:00": 6.6975,
+    "2026-12-18T09:35:00+08:00": 6.7055,
+    "2026-12-18T09:40:00+08:00": 6.7061,
+    "2026-12-18T09:45:00+08:00": 6.7066,
+    "2026-12-18T09:50:00+08:00": 6.7073,
+    "2026-12-18T09:55:00+08:00": 6.7075,
+    "2026-12-18T10:00:00+08:00": 6.7081,
+    "2026-12-18T10:05:00+08:00": 6.7074,
+    "2026-12-18T10:10:00+08:00": 6.7075,
+    "2026-12-18T10:15:00+08:00": 6.7076,
+    "2026-12-18T10:20:00+08:00": 6.708,
+    "2026-12-18T10:25:00+08:00": 6.7081,
+    "2026-12-18T10:30:00+08:00": 6.7082,
+    "2026-12-18T10:35:00+08:00": 6.7085,
+    "2026-12-18T10:40:00+08:00": 6.708,
+    "2026-12-18T10:45:00+08:00": 6.6976,
+    "2026-12-18T10:50:00+08:00": 6.7058,
+    "2026-12-18T10:55:00+08:00": 6.7052,
+    "2026-12-18T11:00:00+08:00": 6.7056,
+    "2026-12-18T11:05:00+08:00": 6.6959,
+    "2026-12-18T11:10:00+08:00": 6.7043,
+    "2026-12-18T11:15:00+08:00": 6.7049
   }
 }
