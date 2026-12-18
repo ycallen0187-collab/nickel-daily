@@ -4345,26 +4345,48 @@
       }
     }
   },
-  "updated_at": "2026-12-18T08:22:13+08:00",
+  "updated_at": "2026-12-18T08:30:49+08:00",
   "status": {
     "lme": {
       "ok": true,
       "latest_date": "2026-12-17",
       "source": "Westmetall fallback",
-      "tachen_rows": 221,
+      "tachen_rows": 244,
       "tachen_first": "2026-01-02",
       "tachen_latest": "2026-12-16",
       "westmetall_rows": 245,
       "westmetall_first": "2026-01-02",
       "westmetall_latest": "2026-12-17",
-      "target_fetched": true,
-      "target_source": "Ta Chen",
-      "target_date": "2026-12-16",
-      "missing_fields": [],
-      "target_complete": true,
-      "written_dates": [
-        "2026-12-16"
-      ]
+      "written_dates": []
+    },
+    "inventory": {
+      "ok": true,
+      "latest_date": "2026-12-17",
+      "source": "Anue",
+      "written_dates": []
+    },
+    "fx": {
+      "ok": true,
+      "latest_date": "2026-12-18",
+      "source": "Yahoo Finance CNY=X (5m)",
+      "rate": 6.6975,
+      "source_time": "08:00",
+      "attempt_errors": [
+        "https://www.stockq.org/forex/USDCNY.php: Detail page: no unambiguous main quote and date; title area: 美元/人民幣匯率 - StockQ.org \n\n \n \n \n \n \n \n\n \n\n \n\n \n \n\n \n \n \n   \n     \n       \n       \n \n \n \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/18  08:30:53  \n   \n \n\n\n \n \n\n \n﻿ \n \n\n \n\n \n 國際貨幣匯率 \n 歐元/美元 \n 英鎊/美元 \n 美元/日圓 \n 美元/人民幣 \n 美元/台幣 \n 亞洲貨幣匯率 \n 澳幣/美元 \n 紐幣/美元 \n 美元/港幣 \n 美元/泰銖 \n 美元/新元 \n 美元/菲披索 \n 美元/馬來幣 \n 美元/印尼盾 \n 美元/印度盧比 \n 歐洲貨幣匯率 \n 美元/俄盧布 \n 美元/南非幣 \n 英鎊/日圓 \n 歐元/日圓 \n 歐元/英鎊 \n 歐元/加幣 \n 歐元/瑞典克朗",
+        "https://www.stockq.org/: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/18  08:30:53  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n \n 債市領先政策轉彎，非投等債布局要趁早 \n 聯博投信    2026-12-14 \n 2026年12月隨著全球通膨與經濟表現持續推進，各國央行的貨幣政策走向再度成為市場焦點。...\n \n 閱讀全文  → \n \n \n\n \n\n\n\n\n \n\n \n \n \n \n \n \n    投資級公司債指數   12/17 \n \n \n AA級公司債指數 \n -0.",
+        "https://www.stockq.org/?utm_source=chatgpt.com: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/18  08:30:53  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n \n 債市領先政策轉彎，非投等債布局要趁早 \n 聯博投信    2026-12-14 \n 2026年12月隨著全球通膨與經濟表現持續推進，各國央行的貨幣政策走向再度成為市場焦點。...\n \n 閱讀全文  → \n \n \n\n \n\n\n\n\n \n\n \n \n \n \n \n \n    投資級公司債指數   12/17 \n \n \n AA級公司債指數 \n -0."
+      ],
+      "fetched_dates": [
+        "2026-12-18"
+      ],
+      "written_dates": [],
+      "report_fx_ok": true
+    },
+    "smm": {
+      "ok": true,
+      "latest_date": "2026-12-17",
+      "source": "Metal.com (CNY average; estimated range)",
+      "written_dates": []
     }
   },
   "fx_history": {
@@ -4571,7 +4593,7 @@
     "rate": 6.6975,
     "date": "2026-12-18",
     "source_time": "08:00",
-    "captured_at": "2026-12-18T08:17:56+08:00",
+    "captured_at": "2026-12-18T08:30:53+08:00",
     "source": "Yahoo Finance CNY=X (5m)",
     "date_basis": "explicit source date",
     "raw_row": [
