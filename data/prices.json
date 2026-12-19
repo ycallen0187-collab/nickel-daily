@@ -4448,7 +4448,7 @@
       }
     }
   },
-  "updated_at": "2026-12-19T08:26:52+08:00",
+  "updated_at": "2026-12-19T09:17:41+08:00",
   "status": {
     "lme": {
       "ok": true,
@@ -4460,6 +4460,11 @@
       "westmetall_rows": 246,
       "westmetall_first": "2026-01-02",
       "westmetall_latest": "2026-12-18",
+      "target_fetched": true,
+      "target_source": "Westmetall fallback",
+      "target_date": "2026-12-18",
+      "missing_fields": [],
+      "target_complete": true,
       "written_dates": [],
       "recheck_dates": [
         "2026-12-16",
@@ -4472,6 +4477,9 @@
       "ok": true,
       "latest_date": "2026-12-17",
       "source": "Anue",
+      "target_date": "2026-12-18",
+      "missing_fields": [],
+      "target_complete": true,
       "written_dates": [],
       "recheck_dates": [
         "2026-12-16",
@@ -4487,13 +4495,17 @@
       "rate": 6.695,
       "source_time": "06:25",
       "attempt_errors": [
-        "https://www.stockq.org/forex/USDCNY.php: Detail page: no unambiguous main quote and date; title area: 美元/人民幣匯率 - StockQ.org \n\n \n \n \n \n \n \n\n \n\n \n\n \n \n\n \n \n \n   \n     \n       \n       \n \n \n \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/19  08:26:57  \n   \n \n\n\n \n \n\n \n﻿ \n \n\n \n\n \n 國際貨幣匯率 \n 歐元/美元 \n 英鎊/美元 \n 美元/日圓 \n 美元/人民幣 \n 美元/台幣 \n 亞洲貨幣匯率 \n 澳幣/美元 \n 紐幣/美元 \n 美元/港幣 \n 美元/泰銖 \n 美元/新元 \n 美元/菲披索 \n 美元/馬來幣 \n 美元/印尼盾 \n 美元/印度盧比 \n 歐洲貨幣匯率 \n 美元/俄盧布 \n 美元/南非幣 \n 英鎊/日圓 \n 歐元/日圓 \n 歐元/英鎊 \n 歐元/加幣 \n 歐元/瑞典克朗",
-        "https://www.stockq.org/: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/19  08:26:57  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n \n \n \n \n \n    投資級公司債指數   12/18 \n \n \n AA級公司債指數 \n 0.20 % \n \n\n \n BBB級公司債指數 \n 0.25 % \n \n\n \n BC綜合公債券指數 \n 0.10 % \n \n\n \n 美國房貸擔保債券 \n 0.06 % \n \n\n \n 吉利美GNMA債券 \n 0.07 % \n \n\n \n 房利美FNMA",
-        "https://www.stockq.org/?utm_source=chatgpt.com: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/19  08:26:58  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n \n \n \n \n \n    投資級公司債指數   12/18 \n \n \n AA級公司債指數 \n 0.20 % \n \n\n \n BBB級公司債指數 \n 0.25 % \n \n\n \n BC綜合公債券指數 \n 0.10 % \n \n\n \n 美國房貸擔保債券 \n 0.06 % \n \n\n \n 吉利美GNMA債券 \n 0.07 % \n \n\n \n 房利美FNMA"
+        "https://www.stockq.org/forex/USDCNY.php: Detail page: no unambiguous main quote and date; title area: 美元/人民幣匯率 - StockQ.org \n\n \n \n \n \n \n \n\n \n\n \n\n \n \n\n \n \n \n   \n     \n       \n       \n \n \n \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/19  09:17:46  \n   \n \n\n\n \n \n\n \n﻿ \n \n\n \n\n \n 國際貨幣匯率 \n 歐元/美元 \n 英鎊/美元 \n 美元/日圓 \n 美元/人民幣 \n 美元/台幣 \n 亞洲貨幣匯率 \n 澳幣/美元 \n 紐幣/美元 \n 美元/港幣 \n 美元/泰銖 \n 美元/新元 \n 美元/菲披索 \n 美元/馬來幣 \n 美元/印尼盾 \n 美元/印度盧比 \n 歐洲貨幣匯率 \n 美元/俄盧布 \n 美元/南非幣 \n 英鎊/日圓 \n 歐元/日圓 \n 歐元/英鎊 \n 歐元/加幣 \n 歐元/瑞典克朗",
+        "https://www.stockq.org/: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/19  09:17:46  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n \n \n \n \n \n    美國公債指數 \n \n \n 美元指數 \n 0.37 % \n 16:59 \n \n\n \n 日圓指數 \n -0.15 % \n 12/18 \n \n\n \n 30年公債價格指數 \n -0.76 % \n 12/17 \n \n\n \n 30年公債利率指數 \n 0.15 % \n 14:59 \n \n\n \n 10年公債利率指數 \n 0.16 ",
+        "https://www.stockq.org/?utm_source=chatgpt.com: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/19  09:17:47  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n \n \n \n \n \n    美國公債指數 \n \n \n 美元指數 \n 0.37 % \n 16:59 \n \n\n \n 日圓指數 \n -0.15 % \n 12/18 \n \n\n \n 30年公債價格指數 \n -0.76 % \n 12/17 \n \n\n \n 30年公債利率指數 \n 0.15 % \n 14:59 \n \n\n \n 10年公債利率指數 \n 0.16 ",
+        "Yahoo daily 2026-12-18: flat OHLC; not automatically saved"
       ],
       "fetched_dates": [
         "2026-12-19"
       ],
+      "target_date": "2026-12-18",
+      "missing_fields": [],
+      "target_complete": true,
       "written_dates": [],
       "report_fx_ok": true
     },
@@ -4501,6 +4513,9 @@
       "ok": true,
       "latest_date": "2026-12-18",
       "source": "Metal.com (CNY average; estimated range)",
+      "target_date": "2026-12-18",
+      "missing_fields": [],
+      "target_complete": true,
       "written_dates": []
     }
   },
@@ -4720,7 +4735,7 @@
     "rate": 6.695,
     "date": "2026-12-19",
     "source_time": "06:25",
-    "captured_at": "2026-12-19T08:26:57+08:00",
+    "captured_at": "2026-12-19T09:17:45+08:00",
     "source": "Yahoo Finance CNY=X (5m)",
     "date_basis": "explicit source date",
     "raw_row": [
