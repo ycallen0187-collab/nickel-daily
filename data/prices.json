@@ -4800,7 +4800,7 @@
       ]
     }
   },
-  "updated_at": "2026-12-24T17:17:46+08:00",
+  "updated_at": "2026-12-24T18:18:41+08:00",
   "status": {
     "lme": {
       "ok": true,
@@ -4836,12 +4836,12 @@
       "ok": true,
       "latest_date": "2026-12-24",
       "source": "Yahoo Finance CNY=X (5m)",
-      "rate": 6.679,
-      "source_time": "17:15",
+      "rate": 6.6688,
+      "source_time": "18:15",
       "attempt_errors": [
-        "https://www.stockq.org/forex/USDCNY.php: Detail page: no unambiguous main quote and date; title area: 美元/人民幣匯率 - StockQ.org \n\n \n \n \n \n \n \n\n \n\n \n\n \n \n\n \n \n \n   \n     \n       \n       \n \n \n \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/24  17:17:50  \n   \n \n\n\n \n \n\n \n﻿ \n \n\n \n\n \n 國際貨幣匯率 \n 歐元/美元 \n 英鎊/美元 \n 美元/日圓 \n 美元/人民幣 \n 美元/台幣 \n 亞洲貨幣匯率 \n 澳幣/美元 \n 紐幣/美元 \n 美元/港幣 \n 美元/泰銖 \n 美元/新元 \n 美元/菲披索 \n 美元/馬來幣 \n 美元/印尼盾 \n 美元/印度盧比 \n 歐洲貨幣匯率 \n 美元/俄盧布 \n 美元/南非幣 \n 英鎊/日圓 \n 歐元/日圓 \n 歐元/英鎊 \n 歐元/加幣 \n 歐元/瑞典克朗",
-        "https://www.stockq.org/: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/24  17:17:51  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n \n 聯博固定收益週訊 \n 聯博投信    2026-12-21 \n 美國12月PMI由53.7降至51.3，為3月以來低點；製造業產出指數降至49.2，重回收縮區間，服務業PMI亦降至51.7...\n \n 閱讀全文  → \n \n \n\n \n\n\n\n\n \n\n \n \n \n \n \n \n    投資級公司債指數   12/23 \n \n \n AA級公司債",
-        "https://www.stockq.org/?utm_source=chatgpt.com: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/24  17:17:51  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n \n 聯博固定收益週訊 \n 聯博投信    2026-12-21 \n 美國12月PMI由53.7降至51.3，為3月以來低點；製造業產出指數降至49.2，重回收縮區間，服務業PMI亦降至51.7...\n \n 閱讀全文  → \n \n \n\n \n\n\n\n\n \n\n \n \n \n \n \n \n    投資級公司債指數   12/23 \n \n \n AA級公司債"
+        "https://www.stockq.org/forex/USDCNY.php: Detail page: no unambiguous main quote and date; title area: 美元/人民幣匯率 - StockQ.org \n\n \n \n \n \n \n \n\n \n\n \n\n \n \n\n \n \n \n   \n     \n       \n       \n \n \n \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/24  18:18:46  \n   \n \n\n\n \n \n\n \n﻿ \n \n\n \n\n \n 國際貨幣匯率 \n 歐元/美元 \n 英鎊/美元 \n 美元/日圓 \n 美元/人民幣 \n 美元/台幣 \n 亞洲貨幣匯率 \n 澳幣/美元 \n 紐幣/美元 \n 美元/港幣 \n 美元/泰銖 \n 美元/新元 \n 美元/菲披索 \n 美元/馬來幣 \n 美元/印尼盾 \n 美元/印度盧比 \n 歐洲貨幣匯率 \n 美元/俄盧布 \n 美元/南非幣 \n 英鎊/日圓 \n 歐元/日圓 \n 歐元/英鎊 \n 歐元/加幣 \n 歐元/瑞典克朗",
+        "https://www.stockq.org/: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/24  18:18:46  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n \n \n \n \n \n    美國公債指數 \n \n \n 美元指數 \n 0.07 % \n 21:37 \n \n\n \n 日圓指數 \n -0.08 % \n 12/23 \n \n\n \n 30年公債價格指數 \n -0.03 % \n 12/23 \n \n\n \n 30年公債利率指數 \n 0.30 % \n 12/23 \n \n\n \n 10年公債利率指數 \n 0.34 ",
+        "https://www.stockq.org/?utm_source=chatgpt.com: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/24  18:18:46  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n \n \n \n \n \n    美國公債指數 \n \n \n 美元指數 \n 0.07 % \n 21:37 \n \n\n \n 日圓指數 \n -0.08 % \n 12/23 \n \n\n \n 30年公債價格指數 \n -0.03 % \n 12/23 \n \n\n \n 30年公債利率指數 \n 0.30 % \n 12/23 \n \n\n \n 10年公債利率指數 \n 0.34 "
       ],
       "fetched_dates": [
         "2026-12-24"
@@ -5129,15 +5129,15 @@
     "note": "Imported historical snapshot; not a scheduled update"
   },
   "latest_fx": {
-    "rate": 6.679,
+    "rate": 6.6688,
     "date": "2026-12-24",
-    "source_time": "17:15",
-    "captured_at": "2026-12-24T17:17:50+08:00",
+    "source_time": "18:15",
+    "captured_at": "2026-12-24T18:18:45+08:00",
     "source": "Yahoo Finance CNY=X (5m)",
     "date_basis": "explicit source date",
     "raw_row": [
-      "2026-12-24 17:15:00+08:00",
-      6.678999900817871
+      "2026-12-24 18:15:00+08:00",
+      6.668799877166748
     ]
   },
   "report_fx_observations": {
@@ -9502,6 +9502,18 @@
     "2026-12-24T17:00:00+08:00": 6.6784,
     "2026-12-24T17:05:00+08:00": 6.6686,
     "2026-12-24T17:10:00+08:00": 6.6783,
-    "2026-12-24T17:15:00+08:00": 6.6788
+    "2026-12-24T17:15:00+08:00": 6.6788,
+    "2026-12-24T17:20:00+08:00": 6.679,
+    "2026-12-24T17:25:00+08:00": 6.68,
+    "2026-12-24T17:30:00+08:00": 6.6793,
+    "2026-12-24T17:35:00+08:00": 6.6793,
+    "2026-12-24T17:40:00+08:00": 6.6793,
+    "2026-12-24T17:45:00+08:00": 6.6694,
+    "2026-12-24T17:50:00+08:00": 6.6793,
+    "2026-12-24T17:55:00+08:00": 6.6794,
+    "2026-12-24T18:00:00+08:00": 6.6693,
+    "2026-12-24T18:05:00+08:00": 6.6693,
+    "2026-12-24T18:10:00+08:00": 6.6688,
+    "2026-12-24T18:15:00+08:00": 6.6688
   }
 }
