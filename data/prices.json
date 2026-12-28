@@ -4952,26 +4952,83 @@
       }
     }
   },
-  "updated_at": "2026-12-28T08:09:23+08:00",
+  "updated_at": "2026-12-28T08:18:09+08:00",
   "status": {
+    "lme": {
+      "ok": true,
+      "latest_date": "2026-12-23",
+      "source": "Ta Chen",
+      "tachen_rows": 249,
+      "tachen_first": "2026-01-02",
+      "tachen_latest": "2026-12-23",
+      "westmetall_rows": 249,
+      "westmetall_first": "2026-01-02",
+      "westmetall_latest": "2026-12-23",
+      "target_fetched": false,
+      "target_source": null,
+      "target_date": "2026-12-27",
+      "missing_fields": [
+        "cash",
+        "three"
+      ],
+      "target_complete": false,
+      "written_dates": [],
+      "recheck_dates": [
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23"
+      ],
+      "corrections": []
+    },
+    "inventory": {
+      "ok": true,
+      "latest_date": "2026-12-25",
+      "source": "Anue",
+      "target_date": "2026-12-27",
+      "missing_fields": [
+        "inventory"
+      ],
+      "target_complete": false,
+      "written_dates": [],
+      "recheck_dates": [
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23"
+      ],
+      "corrections": []
+    },
     "fx": {
       "ok": true,
       "latest_date": "2026-12-28",
       "source": "Yahoo Finance CNY=X (5m)",
       "rate": 6.6803,
-      "source_time": "08:00",
+      "source_time": "08:15",
       "attempt_errors": [
         "https://www.stockq.org/forex/USDCNY.php: Detail quote out of range",
-        "https://www.stockq.org/: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/28  08:09:29  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n \n 聯博固定收益週訊 \n 聯博投信    2026-12-21 \n 美國12月PMI由53.7降至51.3，為3月以來低點；製造業產出指數降至49.2，重回收縮區間，服務業PMI亦降至51.7...\n \n 閱讀全文  → \n \n \n\n \n\n\n\n\n \n\n \n \n \n \n \n \n    投資級公司債指數   12/24 \n \n \n AA級公司債",
-        "https://www.stockq.org/?utm_source=chatgpt.com: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/28  08:09:29  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n \n 聯博固定收益週訊 \n 聯博投信    2026-12-21 \n 美國12月PMI由53.7降至51.3，為3月以來低點；製造業產出指數降至49.2，重回收縮區間，服務業PMI亦降至51.7...\n \n 閱讀全文  → \n \n \n\n \n\n\n\n\n \n\n \n \n \n \n \n \n    投資級公司債指數   12/24 \n \n \n AA級公司債"
+        "https://www.stockq.org/: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/28  08:18:17  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n \n 債市領先政策轉彎，非投等債布局要趁早 \n 聯博投信    2026-12-14 \n 2026年12月隨著全球通膨與經濟表現持續推進，各國央行的貨幣政策走向再度成為市場焦點。...\n \n 閱讀全文  → \n \n \n\n \n\n\n\n\n \n\n \n \n \n \n \n \n    非投資級公司債指數   12/24 \n \n \n CCC債券指數 \n 0.0",
+        "https://www.stockq.org/?utm_source=chatgpt.com: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/28  08:18:18  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n \n 債市領先政策轉彎，非投等債布局要趁早 \n 聯博投信    2026-12-14 \n 2026年12月隨著全球通膨與經濟表現持續推進，各國央行的貨幣政策走向再度成為市場焦點。...\n \n 閱讀全文  → \n \n \n\n \n\n\n\n\n \n\n \n \n \n \n \n \n    非投資級公司債指數   12/24 \n \n \n CCC債券指數 \n 0.0"
       ],
       "fetched_dates": [
         "2026-12-28"
       ],
-      "written_dates": [
-        "2026-12-28"
-      ],
+      "target_date": "2026-12-27",
+      "missing_fields": [],
+      "target_complete": true,
+      "written_dates": [],
       "report_fx_ok": true
+    },
+    "smm": {
+      "ok": true,
+      "latest_date": "2026-12-25",
+      "source": "Metal.com (CNY average; estimated range)",
+      "target_date": "2026-12-27",
+      "missing_fields": [
+        "low",
+        "high",
+        "smmAvg"
+      ],
+      "target_complete": false,
+      "written_dates": []
     }
   },
   "fx_history": {
@@ -5297,12 +5354,12 @@
   "latest_fx": {
     "rate": 6.6803,
     "date": "2026-12-28",
-    "source_time": "08:00",
-    "captured_at": "2026-12-28T08:09:28+08:00",
+    "source_time": "08:15",
+    "captured_at": "2026-12-28T08:18:17+08:00",
     "source": "Yahoo Finance CNY=X (5m)",
     "date_basis": "explicit source date",
     "raw_row": [
-      "2026-12-28 08:00:00+08:00",
+      "2026-12-28 08:15:00+08:00",
       6.680300235748291
     ]
   },
@@ -9958,6 +10015,7 @@
     "2026-12-26T02:45:00+08:00": 6.6702,
     "2026-12-26T02:50:00+08:00": 6.6713,
     "2026-12-26T05:35:00+08:00": 6.6713,
-    "2026-12-28T08:05:00+08:00": 6.6803
+    "2026-12-28T08:05:00+08:00": 6.6803,
+    "2026-12-28T08:15:00+08:00": 6.6713
   }
 }
