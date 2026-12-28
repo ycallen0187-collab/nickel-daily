@@ -4769,7 +4769,8 @@
       "sources": {
         "fx": "Yahoo Finance CNY=X (5m)",
         "smm": "https://www-old.metal.com/Nickel/202412310017",
-        "inventory": "https://invest.cnyes.com/EOD/detail/NDWS"
+        "inventory": "https://invest.cnyes.com/EOD/detail/NDWS",
+        "lme": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Ni_cash"
       },
       "low": 1022,
       "high": 1043,
@@ -4850,7 +4851,9 @@
         "locked": true,
         "source": "Yahoo Finance CNY=X (5m completed close)"
       },
-      "inventory": 258390.0
+      "inventory": 258390.0,
+      "cash": 14805.0,
+      "three": 14985.0
     },
     "2026-12-25": {
       "fx": 6.6693,
@@ -4981,23 +4984,25 @@
       ]
     }
   },
-  "updated_at": "2026-12-28T19:25:58+08:00",
+  "updated_at": "2026-12-28T22:18:09+08:00",
   "status": {
     "lme": {
       "ok": true,
-      "latest_date": "2026-12-23",
-      "source": "Ta Chen",
+      "latest_date": "2026-12-24",
+      "source": "Westmetall fallback",
       "tachen_rows": 249,
       "tachen_first": "2026-01-02",
       "tachen_latest": "2026-12-23",
-      "westmetall_rows": 249,
+      "westmetall_rows": 250,
       "westmetall_first": "2026-01-02",
-      "westmetall_latest": "2026-12-23",
-      "written_dates": [],
+      "westmetall_latest": "2026-12-24",
+      "written_dates": [
+        "2026-12-24"
+      ],
       "recheck_dates": [
-        "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ],
       "corrections": []
     },
@@ -5007,9 +5012,9 @@
       "source": "Anue",
       "written_dates": [],
       "recheck_dates": [
-        "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ],
       "corrections": []
     },
@@ -5017,12 +5022,12 @@
       "ok": true,
       "latest_date": "2026-12-28",
       "source": "Yahoo Finance CNY=X (5m)",
-      "rate": 6.6718,
-      "source_time": "19:20",
+      "rate": 6.6705,
+      "source_time": "22:15",
       "attempt_errors": [
-        "https://www.stockq.org/forex/USDCNY.php: Detail page: no unambiguous main quote and date; title area: 美元/人民幣匯率 - StockQ.org \n\n \n \n \n \n \n \n\n \n\n \n\n \n \n\n \n \n \n   \n     \n       \n       \n \n \n \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/28  19:26:03  \n   \n \n\n\n \n \n\n \n﻿ \n \n\n \n\n \n 國際貨幣匯率 \n 歐元/美元 \n 英鎊/美元 \n 美元/日圓 \n 美元/人民幣 \n 美元/台幣 \n 亞洲貨幣匯率 \n 澳幣/美元 \n 紐幣/美元 \n 美元/港幣 \n 美元/泰銖 \n 美元/新元 \n 美元/菲披索 \n 美元/馬來幣 \n 美元/印尼盾 \n 美元/印度盧比 \n 歐洲貨幣匯率 \n 美元/俄盧布 \n 美元/南非幣 \n 英鎊/日圓 \n 歐元/日圓 \n 歐元/英鎊 \n 歐元/加幣 \n 歐元/瑞典克朗",
-        "https://www.stockq.org/: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/28  19:26:03  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n \n 聯博固定收益週訊 \n 聯博投信    2026-12-21 \n 美國12月PMI由53.7降至51.3，為3月以來低點；製造業產出指數降至49.2，重回收縮區間，服務業PMI亦降至51.7...\n \n 閱讀全文  → \n \n \n\n \n\n\n\n\n \n\n \n \n \n \n \n \n    投資級公司債指數   12/24 \n \n \n AA級公司債",
-        "https://www.stockq.org/?utm_source=chatgpt.com: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/28  19:26:03  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n \n 聯博固定收益週訊 \n 聯博投信    2026-12-21 \n 美國12月PMI由53.7降至51.3，為3月以來低點；製造業產出指數降至49.2，重回收縮區間，服務業PMI亦降至51.7...\n \n 閱讀全文  → \n \n \n\n \n\n\n\n\n \n\n \n \n \n \n \n \n    投資級公司債指數   12/24 \n \n \n AA級公司債"
+        "https://www.stockq.org/forex/USDCNY.php: Detail page: no unambiguous main quote and date; title area: 美元/人民幣匯率 - StockQ.org \n\n \n \n \n \n \n \n\n \n\n \n\n \n \n\n \n \n \n   \n     \n       \n       \n \n \n \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/28  22:18:15  \n   \n \n\n\n \n \n\n \n﻿ \n \n\n \n\n \n 國際貨幣匯率 \n 歐元/美元 \n 英鎊/美元 \n 美元/日圓 \n 美元/人民幣 \n 美元/台幣 \n 亞洲貨幣匯率 \n 澳幣/美元 \n 紐幣/美元 \n 美元/港幣 \n 美元/泰銖 \n 美元/新元 \n 美元/菲披索 \n 美元/馬來幣 \n 美元/印尼盾 \n 美元/印度盧比 \n 歐洲貨幣匯率 \n 美元/俄盧布 \n 美元/南非幣 \n 英鎊/日圓 \n 歐元/日圓 \n 歐元/英鎊 \n 歐元/加幣 \n 歐元/瑞典克朗",
+        "https://www.stockq.org/: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/28  22:18:16  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n\n \n\n \n\n \n \n\n \n \n 10年期公債期貨 ： 108.6875 \n    \n (美東時間 00:36) \n \n \n\n \n 未平倉量：819,289  \n (108.6406 ~ 108.7813) \n \n \n \n \n\n \n \n \n \n \n\n\n \n\n \n\n \n\n\n \n\n \n \n 債市領先政策轉彎，非投等債布局要趁早 \n 聯博投信    2026-12-14 \n 2026年",
+        "https://www.stockq.org/?utm_source=chatgpt.com: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 12/28  22:18:16  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n\n \n\n \n\n \n \n\n \n \n 10年期公債期貨 ： 108.6875 \n    \n (美東時間 00:36) \n \n \n\n \n 未平倉量：819,289  \n (108.6406 ~ 108.7813) \n \n \n \n \n\n \n \n \n \n \n\n\n \n\n \n\n \n\n\n \n\n \n \n 債市領先政策轉彎，非投等債布局要趁早 \n 聯博投信    2026-12-14 \n 2026年"
       ],
       "fetched_dates": [
         "2026-12-28"
@@ -5358,15 +5363,15 @@
     "note": "Imported historical snapshot; not a scheduled update"
   },
   "latest_fx": {
-    "rate": 6.6718,
+    "rate": 6.6705,
     "date": "2026-12-28",
-    "source_time": "19:20",
-    "captured_at": "2026-12-28T19:26:02+08:00",
+    "source_time": "22:15",
+    "captured_at": "2026-12-28T22:18:15+08:00",
     "source": "Yahoo Finance CNY=X (5m)",
     "date_basis": "explicit source date",
     "raw_row": [
-      "2026-12-28 19:20:00+08:00",
-      6.671800136566162
+      "2026-12-28 22:15:00+08:00",
+      6.670499801635742
     ]
   },
   "report_fx_observations": {
@@ -10143,6 +10148,32 @@
     "2026-12-28T19:05:00+08:00": 6.6718,
     "2026-12-28T19:10:00+08:00": 6.6718,
     "2026-12-28T19:15:00+08:00": 6.6718,
-    "2026-12-28T19:25:00+08:00": 6.6718
+    "2026-12-28T19:25:00+08:00": 6.6718,
+    "2026-12-28T19:30:00+08:00": 6.6718,
+    "2026-12-28T19:35:00+08:00": 6.6829,
+    "2026-12-28T19:45:00+08:00": 6.6719,
+    "2026-12-28T19:50:00+08:00": 6.6719,
+    "2026-12-28T20:00:00+08:00": 6.6719,
+    "2026-12-28T20:05:00+08:00": 6.6719,
+    "2026-12-28T20:10:00+08:00": 6.6719,
+    "2026-12-28T20:15:00+08:00": 6.6719,
+    "2026-12-28T20:25:00+08:00": 6.6719,
+    "2026-12-28T20:30:00+08:00": 6.6719,
+    "2026-12-28T20:35:00+08:00": 6.6719,
+    "2026-12-28T20:45:00+08:00": 6.6719,
+    "2026-12-28T20:55:00+08:00": 6.6719,
+    "2026-12-28T21:00:00+08:00": 6.6828,
+    "2026-12-28T21:05:00+08:00": 6.6718,
+    "2026-12-28T21:10:00+08:00": 6.6821,
+    "2026-12-28T21:15:00+08:00": 6.6713,
+    "2026-12-28T21:25:00+08:00": 6.6712,
+    "2026-12-28T21:30:00+08:00": 6.6712,
+    "2026-12-28T21:40:00+08:00": 6.6712,
+    "2026-12-28T21:45:00+08:00": 6.6706,
+    "2026-12-28T21:50:00+08:00": 6.6706,
+    "2026-12-28T21:55:00+08:00": 6.6705,
+    "2026-12-28T22:05:00+08:00": 6.6705,
+    "2026-12-28T22:10:00+08:00": 6.6705,
+    "2026-12-28T22:15:00+08:00": 6.6705
   }
 }
