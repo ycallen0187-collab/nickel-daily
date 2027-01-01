@@ -5222,8 +5222,10 @@
       "fx": 6.6617,
       "fxCapturedAt": "2026-12-31T04:47:05+08:00",
       "sources": {
-        "fx": "Yahoo Finance CNY=X (5m)"
-      }
+        "fx": "Yahoo Finance CNY=X (5m)",
+        "inventory": "https://invest.cnyes.com/EOD/detail/NDWS"
+      },
+      "inventory": 251508.0
     },
     "2027-01-01": {
       "fx": 6.6543,
@@ -5233,7 +5235,7 @@
       }
     }
   },
-  "updated_at": "2027-01-01T08:17:41+08:00",
+  "updated_at": "2027-01-01T09:17:53+08:00",
   "status": {
     "lme": {
       "ok": false,
@@ -5254,14 +5256,14 @@
     },
     "inventory": {
       "ok": true,
-      "latest_date": "2026-12-30",
+      "latest_date": "2026-12-31",
       "source": "Anue",
       "target_date": "2026-12-31",
-      "missing_fields": [
-        "inventory"
+      "missing_fields": [],
+      "target_complete": true,
+      "written_dates": [
+        "2026-12-31"
       ],
-      "target_complete": false,
-      "written_dates": [],
       "recheck_dates": [
         "2026-12-24",
         "2026-12-29",
@@ -5276,9 +5278,9 @@
       "rate": 6.6654,
       "source_time": "07:15",
       "attempt_errors": [
-        "https://www.stockq.org/forex/USDCNY.php: Detail page: no unambiguous main quote and date; title area: 美元/人民幣匯率 - StockQ.org \n\n \n \n \n \n \n \n\n \n\n \n\n \n \n\n \n \n \n   \n     \n       \n       \n \n \n \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 1/1  08:17:46  \n   \n \n\n\n \n \n\n \n﻿ \n \n\n \n\n \n 國際貨幣匯率 \n 歐元/美元 \n 英鎊/美元 \n 美元/日圓 \n 美元/人民幣 \n 美元/台幣 \n 亞洲貨幣匯率 \n 澳幣/美元 \n 紐幣/美元 \n 美元/港幣 \n 美元/泰銖 \n 美元/新元 \n 美元/菲披索 \n 美元/馬來幣 \n 美元/印尼盾 \n 美元/印度盧比 \n 歐洲貨幣匯率 \n 美元/俄盧布 \n 美元/南非幣 \n 英鎊/日圓 \n 歐元/日圓 \n 歐元/英鎊 \n 歐元/加幣 \n 歐元/瑞典克朗 \n",
-        "https://www.stockq.org/: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 1/1  08:17:46  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n \n \n \n \n \n    美國公債指數 \n \n \n 美元指數 \n 0.07 % \n 21:37 \n \n\n \n 日圓指數 \n -0.38 % \n 12/31 \n \n\n \n 30年公債價格指數 \n -0.98 % \n 12/31 \n \n\n \n 30年公債利率指數 \n 2.01 % \n 12/31 \n \n\n \n 10年公債利率指數 \n 2.85 % ",
-        "https://www.stockq.org/?utm_source=chatgpt.com: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 1/1  08:17:46  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n \n \n \n \n \n    美國公債指數 \n \n \n 美元指數 \n 0.07 % \n 21:37 \n \n\n \n 日圓指數 \n -0.38 % \n 12/31 \n \n\n \n 30年公債價格指數 \n -0.98 % \n 12/31 \n \n\n \n 30年公債利率指數 \n 2.01 % \n 12/31 \n \n\n \n 10年公債利率指數 \n 2.85 % ",
+        "https://www.stockq.org/forex/USDCNY.php: Detail page: no unambiguous main quote and date; title area: 美元/人民幣匯率 - StockQ.org \n\n \n \n \n \n \n \n\n \n\n \n\n \n \n\n \n \n \n   \n     \n       \n       \n \n \n \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 1/1  09:17:58  \n   \n \n\n\n \n \n\n \n﻿ \n \n\n \n\n \n 國際貨幣匯率 \n 歐元/美元 \n 英鎊/美元 \n 美元/日圓 \n 美元/人民幣 \n 美元/台幣 \n 亞洲貨幣匯率 \n 澳幣/美元 \n 紐幣/美元 \n 美元/港幣 \n 美元/泰銖 \n 美元/新元 \n 美元/菲披索 \n 美元/馬來幣 \n 美元/印尼盾 \n 美元/印度盧比 \n 歐洲貨幣匯率 \n 美元/俄盧布 \n 美元/南非幣 \n 英鎊/日圓 \n 歐元/日圓 \n 歐元/英鎊 \n 歐元/加幣 \n 歐元/瑞典克朗 \n",
+        "https://www.stockq.org/: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 1/1  09:17:58  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n \n \n \n \n \n    投資級公司債指數   12/31 \n \n \n AA級公司債指數 \n -0.90 % \n \n\n \n BBB級公司債指數 \n -0.76 % \n \n\n \n BC綜合公債券指數 \n -0.73 % \n \n\n \n 美國房貸擔保債券 \n -0.89 % \n \n\n \n 吉利美GNMA債券 \n -0.88 % \n \n\n \n 房利美F",
+        "https://www.stockq.org/?utm_source=chatgpt.com: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 1/1  09:17:58  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n \n \n \n \n \n    投資級公司債指數   12/31 \n \n \n AA級公司債指數 \n -0.90 % \n \n\n \n BBB級公司債指數 \n -0.76 % \n \n\n \n BC綜合公債券指數 \n -0.73 % \n \n\n \n 美國房貸擔保債券 \n -0.89 % \n \n\n \n 吉利美GNMA債券 \n -0.88 % \n \n\n \n 房利美F",
         "Yahoo daily 2026-12-31: flat OHLC; not automatically saved"
       ],
       "fetched_dates": [
@@ -5675,7 +5677,7 @@
     "rate": 6.6654,
     "date": "2027-01-01",
     "source_time": "07:15",
-    "captured_at": "2027-01-01T08:17:45+08:00",
+    "captured_at": "2027-01-01T09:17:58+08:00",
     "source": "Yahoo Finance CNY=X (5m)",
     "date_basis": "explicit source date",
     "raw_row": [
