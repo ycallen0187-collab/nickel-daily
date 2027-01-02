@@ -5242,17 +5242,11 @@
       }
     }
   },
-  "updated_at": "2027-01-02T09:17:51+08:00",
+  "updated_at": "2027-01-02T09:58:32+08:00",
   "status": {
     "lme": {
       "ok": false,
       "error": "Locator.wait_for: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"frame[name=\\\"bottomFrame\\\"]\").content_frame.get_by_text(re.compile(r\"Nickel Cash and 3 Month Prices\")) to be visible\n",
-      "target_date": "2027-01-01",
-      "missing_fields": [
-        "cash",
-        "three"
-      ],
-      "target_complete": false,
       "written_dates": [],
       "recheck_dates": [
         "2026-12-24",
@@ -5265,11 +5259,6 @@
       "ok": true,
       "latest_date": "2026-12-31",
       "source": "Anue",
-      "target_date": "2027-01-01",
-      "missing_fields": [
-        "inventory"
-      ],
-      "target_complete": false,
       "written_dates": [],
       "recheck_dates": [
         "2026-12-24",
@@ -5286,28 +5275,18 @@
       "source_time": "07:55",
       "attempt_errors": [
         "https://www.stockq.org/forex/USDCNY.php: Detail quote out of range",
-        "https://www.stockq.org/: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 1/2  09:18:25  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n\n \n\n \n \n 美國10年期公債殖利率 & 美國2年期公債殖利率 走勢比較圖 \n \n \n\n \n \n \n \n \n\n\n \n \n\n\n\n\n \n\n\n \n \n 10年期公債殖利率 ： 5.210% \n    \n (美東時間 12/31) \n \n \n\n \n \n 日區間：5.21% ~ 5.21% \n \n \n \n\n \n\n \n\n\n\n\n\n \n \n\n\n \n\n\n \n ",
-        "https://www.stockq.org/?utm_source=chatgpt.com: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 1/2  09:18:25  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n\n \n\n \n \n 美國10年期公債殖利率 & 美國2年期公債殖利率 走勢比較圖 \n \n \n\n \n \n \n \n \n\n\n \n \n\n\n\n\n \n\n\n \n \n 10年期公債殖利率 ： 5.210% \n    \n (美東時間 12/31) \n \n \n\n \n \n 日區間：5.21% ~ 5.21% \n \n \n \n\n \n\n \n\n\n\n\n\n \n \n\n\n \n\n\n \n "
+        "https://www.stockq.org/: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 1/2  09:59:07  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n\n \n\n \n \n 台灣加權指數 & 香港恆生指數 走勢比較圖 \n \n \n\n \n \n \n \n \n\n\n \n \n\n\n\n\n \n\n \n \n \n\n \n\n\n\n\n\n \n \n\n\n \n\n\n \n \n\n \n \n \n\n \n股市行事曆：\n 01/04  • 23:00 美國製造業PMI\n  \n 01/08  • 21:30 美國非農就業數據、美國失業率\n  \n 01/13 ",
+        "https://www.stockq.org/?utm_source=chatgpt.com: Detail page: no unambiguous main quote and date; title area: \n \n \n \n \n \n \n \n StockQ 國際股市指數 \n \n \n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n\n \n \n   \n     \n       \n       \n     \n   \n   \n     \n \n\n\t\t 首頁  \n\t\t\n\t\t 市場動態  \n\t\t 歷史股價  \n\t\t 基金淨值  \n\t\t 基金分類  \n\t\t 經濟數據  \n         股市比較 \n         期貨報告 \n\t\t ETF \n\t\t 熱門美股 \n\t\t 投資觀點  \n         行事曆 \n\t\t 辦美卡 \n\n \n 1/2  09:59:07  \n   \n \n\n\t\t\n\n\n \n\n \n\n \n\n\n \n \n\n\n \n\n \n\n \n\n \n\n\n \n\n\n \n\n \n\n \n\n \n \n 台灣加權指數 & 香港恆生指數 走勢比較圖 \n \n \n\n \n \n \n \n \n\n\n \n \n\n\n\n\n \n\n \n \n \n\n \n\n\n\n\n\n \n \n\n\n \n\n\n \n \n\n \n \n \n\n \n股市行事曆：\n 01/04  • 23:00 美國製造業PMI\n  \n 01/08  • 21:30 美國非農就業數據、美國失業率\n  \n 01/13 "
       ],
       "fetched_dates": [
         "2027-01-02"
       ],
-      "target_date": "2027-01-01",
-      "missing_fields": [],
-      "target_complete": true,
       "written_dates": [],
       "report_fx_ok": true
     },
     "smm": {
       "ok": false,
       "error": "Locator.wait_for: Timeout 20000ms exceeded.\nCall log:\n  - waiting for get_by_text(\"Original\", exact=True).first to be visible\n",
-      "target_date": "2027-01-01",
-      "missing_fields": [
-        "low",
-        "high",
-        "smmAvg"
-      ],
-      "target_complete": false,
       "written_dates": []
     }
   },
@@ -5695,7 +5674,7 @@
     "rate": 6.6543,
     "date": "2027-01-02",
     "source_time": "07:55",
-    "captured_at": "2027-01-02T09:18:24+08:00",
+    "captured_at": "2027-01-02T09:59:06+08:00",
     "source": "Yahoo Finance CNY=X (5m)",
     "date_basis": "explicit source date",
     "raw_row": [
